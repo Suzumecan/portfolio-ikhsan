@@ -1,331 +1,1376 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="aurora">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portofolio Ikhsan Rasyid Rabbani - Cyber Security Enthusiast, CTF Player & Bug Bounty Hunter">
-    <meta name="keywords" content="Cyber Security, CTF, Bug Bounty, Ethical Hacking, Ikhsan Rasyid Rabbani">
-    <link rel="icon" href="assets/WhatsApp Image 2026-05-22 at 10.41.00.jpeg" type="image/x-icon">
+    <meta name="description" content="Portofolio Ikhsan Rasyid Rabbani — Penetration Testing (Ethical Hacker), Network System Administrator, Programmer. Siswa SMKN 69 Jakarta jurusan SIJA. 9 sertifikasi, 2x LKS Cyber Security Jakarta Timur, Juara 3 CTF Nasional, Bug Bounty pertama di E-Learning SMKN 69.">
+    <meta name="keywords" content="Cyber Security, Penetration Testing, Bug Bounty, CTF, Ethical Hacking, Ikhsan Rasyid Rabbani, SMKN 69, SIJA, Kali Linux, Snort, Network Administrator, Jakarta Timur">
+    <meta name="author" content="Ikhsan Rasyid Rabbani">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0A0A14">
+    <meta name="color-scheme" content="dark">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Ikhsan Rasyid Rabbani | Cyber Security Portfolio">
+    <meta property="og:description" content="Penetration Testing • Network System Administrator • Programmer. 9 sertifikasi, 2x LKS Cyber Security Jakarta Timur, Juara 3 CTF Nasional.">
+    <meta property="og:image" content="assets/WhatsApp Image 2026-05-22 at 10.41.00.jpeg">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Portfolio Ikhsan Rasyid Rabbani">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ikhsan Rasyid Rabbani | Cyber Security Portfolio">
+    <meta name="twitter:description" content="Penetration Testing • Network System Administrator • Programmer. SMKN 69 Jakarta — SIJA.">
+    <meta name="twitter:image" content="assets/WhatsApp Image 2026-05-22 at 10.41.00.jpeg">
+
+    <link rel="icon" href="assets/WhatsApp Image 2026-05-22 at 10.41.00.jpeg" type="image/jpeg">
+    <link rel="apple-touch-icon" href="assets/WhatsApp Image 2026-05-22 at 10.41.00.jpeg">
     <title>Ikhsan Rasyid Rabbani | Cyber Security Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ikhsan Rasyid Rabbani",
+      "jobTitle": "Penetration Testing (Ethical Hacker), Programmer, Network System Administrator",
+      "description": "Siswa SMK jurusan Sistem Informasi Jaringan dan Aplikasi dengan fokus pada Cyber Security, khususnya penetration testing dan web security.",
+      "email": "mailto:ikhsanrasyidrabbani@gmail.com",
+      "telephone": "+6281319762418",
+      "address": { "@type": "PostalAddress", "addressLocality": "Duren Sawit", "addressRegion": "Jakarta Timur", "addressCountry": "ID" },
+      "alumniOf": { "@type": "EducationalOrganization", "name": "SMKN 69 Jakarta" },
+      "sameAs": [
+        "https://github.com/Suzumecan",
+        "https://www.linkedin.com/in/ikhsan-rasyid-rabbani-627b84371",
+        "https://www.instagram.com/ikhsan.rasyid__"
+      ],
+      "knowsAbout": ["Cyber Security","Penetration Testing","Bug Bounty","Capture The Flag","Linux","Networking","PHP","Docker"]
+    }
+    </script>
 </head>
 <body>
-    <!-- Animated Background -->
-    <div class="bg-animation"></div>
 
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <div class="logo"><span>IKHSAN</span> Rasyid Rabbani</div>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+    <a href="#home" class="skip-link">Lewati ke konten utama</a>
+
+    <noscript>
+        <div class="noscript-note">
+            JavaScript nonaktif — animasi, filter sertifikat, dan penghitung angka tidak berjalan, tetapi seluruh konten portofolio tetap dapat dibaca.
         </div>
+    </noscript>
+
+    <!-- ══════════════════ PRELOADER ══════════════════ -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">IR</div>
+            <div class="preloader-rings" aria-hidden="true">
+                <span class="pr pr-1"></span>
+                <span class="pr pr-2"></span>
+                <span class="pr pr-3"></span>
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+            <p class="preloader-text" id="preloaderText">Loading Portfolio...</p>
+            <div class="preloader-dots" aria-hidden="true">
+                <i data-accent="violet"></i><i data-accent="indigo"></i><i data-accent="cyan"></i>
+                <i data-accent="emerald"></i><i data-accent="lime"></i><i data-accent="amber"></i>
+                <i data-accent="orange"></i><i data-accent="rose"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════════════ CUSTOM CURSOR ══════════════════ -->
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="cursor-follower" id="cursorFollower" aria-hidden="true"></div>
+
+    <!-- ══════════════════ BACKGROUND LAYERS ══════════════════ -->
+    <div class="bg-mesh" aria-hidden="true"></div>
+    <div class="bg-aurora" aria-hidden="true">
+        <span class="aurora-band ab-1"></span>
+        <span class="aurora-band ab-2"></span>
+        <span class="aurora-band ab-3"></span>
+    </div>
+    <div class="bg-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+        <div class="shape shape-6"></div>
+        <div class="shape shape-7"></div>
+    </div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-sparkles" id="bgSparkles" aria-hidden="true"></div>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- ══════════════════ SCROLL PROGRESS ══════════════════ -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- ══════════════════ SECTION DOTS NAV ══════════════════ -->
+    <nav class="section-dots" id="sectionDots" aria-label="Navigasi cepat antar bagian">
+        <a href="#home"           class="sdot" data-accent="violet"  data-label="Beranda"      aria-label="Beranda"></a>
+        <a href="#about"          class="sdot" data-accent="indigo"  data-label="Tentang"      aria-label="Tentang"></a>
+        <a href="#services"       class="sdot" data-accent="blue"    data-label="Layanan"      aria-label="Layanan"></a>
+        <a href="#journey"        class="sdot" data-accent="cyan"    data-label="Perjalanan"   aria-label="Perjalanan"></a>
+        <a href="#skills"         class="sdot" data-accent="teal"    data-label="Keahlian"     aria-label="Keahlian"></a>
+        <a href="#experience"     class="sdot" data-accent="emerald" data-label="Pengalaman"   aria-label="Pengalaman"></a>
+        <a href="#certifications" class="sdot" data-accent="lime"    data-label="Sertifikasi"  aria-label="Sertifikasi"></a>
+        <a href="#projects"       class="sdot" data-accent="amber"   data-label="Proyek"       aria-label="Proyek"></a>
+        <a href="#lab"            class="sdot" data-accent="orange"  data-label="Lab"          aria-label="Lab"></a>
+        <a href="#roadmap"        class="sdot" data-accent="rose"    data-label="Roadmap"      aria-label="Roadmap"></a>
+        <a href="#faq"            class="sdot" data-accent="magenta" data-label="FAQ"          aria-label="FAQ"></a>
+        <a href="#contact"        class="sdot" data-accent="red"     data-label="Kontak"       aria-label="Kontak"></a>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>
-                Hi, I'm
-                <span class="gradient-text">Ikhsan Rasyid Rabbani</span>
-            </h1>
-            <p class="subtitle">
-                Cyber Security Enthusiast | Offensive Security | Bug Bounty Hunter
-            </p>
+    <!-- ══════════════════ FLOATING TOOL DOCK ══════════════════ -->
+    <div class="float-dock" id="floatDock">
+        <div class="theme-picker" id="themePicker">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-expanded="false" aria-controls="themePanel" title="Ganti tema warna">
+                <span class="theme-wheel" aria-hidden="true"></span>
+                <span class="theme-toggle-text">Warna</span>
+            </button>
+            <div class="theme-panel" id="themePanel" role="group" aria-label="Pilihan tema warna">
+                <span class="theme-panel-title">Pilih Tema</span>
+                <button class="theme-swatch" type="button" data-theme="aurora"  aria-label="Tema Aurora"><i style="--s1:#8B5CF6;--s2:#22D3EE"></i><span>Aurora</span></button>
+                <button class="theme-swatch" type="button" data-theme="sunset"  aria-label="Tema Sunset"><i style="--s1:#FF7A45;--s2:#F0389C"></i><span>Sunset</span></button>
+                <button class="theme-swatch" type="button" data-theme="ocean"   aria-label="Tema Ocean"><i style="--s1:#4C6FFF;--s2:#14B8A6"></i><span>Ocean</span></button>
+                <button class="theme-swatch" type="button" data-theme="candy"   aria-label="Tema Candy"><i style="--s1:#EC4899;--s2:#8B5CF6"></i><span>Candy</span></button>
+                <button class="theme-swatch" type="button" data-theme="forest"  aria-label="Tema Forest"><i style="--s1:#10B981;--s2:#A3E635"></i><span>Forest</span></button>
+                <button class="theme-swatch" type="button" data-theme="magma"   aria-label="Tema Magma"><i style="--s1:#FF4D6D;--s2:#FFB020"></i><span>Magma</span></button>
+            </div>
+        </div>
+        <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 19V5M5 12L12 5L19 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+    </div>
 
-            <div class="terminal-box">
-                <div class="terminal-header">
-                    <div class="terminal-dot red"></div>
-                    <div class="terminal-dot yellow"></div>
-                    <div class="terminal-dot green"></div>
+    <!-- ══════════════════ NAVIGATION ══════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Kembali ke beranda">
+                <span class="logo-icon">IR</span>
+                <span class="logo-text">IKHSAN</span>
+                <span class="logo-dot">.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home"           class="nav-link" data-accent="violet">Beranda</a></li>
+                <li><a href="#about"          class="nav-link" data-accent="indigo">Tentang</a></li>
+                <li><a href="#journey"        class="nav-link" data-accent="cyan">Perjalanan</a></li>
+                <li><a href="#skills"         class="nav-link" data-accent="teal">Keahlian</a></li>
+                <li><a href="#experience"     class="nav-link" data-accent="emerald">Pengalaman</a></li>
+                <li><a href="#certifications" class="nav-link" data-accent="lime">Sertifikasi</a></li>
+                <li><a href="#projects"       class="nav-link" data-accent="amber">Proyek</a></li>
+                <li><a href="#lab"            class="nav-link" data-accent="orange">Lab</a></li>
+                <li><a href="#faq"            class="nav-link" data-accent="magenta">FAQ</a></li>
+                <li><a href="#contact"        class="nav-link" data-accent="red">Kontak</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-cta">
+                <span class="status-dot"></span> Hubungi Saya
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="nav-rainbow" aria-hidden="true"></div>
+    </nav>
+
+    <!-- ══════════════════ HERO ══════════════════ -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-in">
+                    <span class="status-dot"></span>
+                    Available for Collaboration &amp; Internship
                 </div>
-                <div class="terminal-body">
-                    <div><span class="prompt">ikhsan@kali:~$</span> whoami</div>
-                    <div>→ SMK Student | SIJA Major</div>
-                    <div>→ CTF Player & Bug Bounty Hunter</div>
-                    <div>→ Passionate about Ethical Hacking</div>
-                    <div><span class="prompt">ikhsan@kali:~$</span> <span class="cursor"></span></div>
+
+                <h1 class="hero-title animate-in delay-1">
+                    <span class="title-line">Saya</span>
+                    <span class="title-line gradient-text rainbow-text">Ikhsan</span>
+                    <span class="title-line">Rasyid Rabbani</span>
+                </h1>
+
+                <p class="hero-subtitle animate-in delay-2">
+                    Penetration Testing <span class="divider" data-accent="cyan">•</span>
+                    Network System Administrator <span class="divider" data-accent="amber">•</span>
+                    Programmer
+                </p>
+
+                <div class="hero-rotator animate-in delay-2" aria-live="polite">
+                    <span class="rotator-prefix">Fokus saya:</span>
+                    <span class="rotator-words" id="roleRotator"
+                          data-words="Web Security,Penetration Testing,Bug Bounty,CTF Player,Linux Hardening,Network Config">Web Security</span>
+                    <span class="rotator-caret" aria-hidden="true"></span>
+                </div>
+
+                <p class="hero-description animate-in delay-3">
+                    Siswa <strong>SMKN 69 Jakarta</strong> jurusan <strong>SIJA</strong> yang berfokus pada
+                    <strong>keamanan siber</strong>, khususnya <strong>penetration testing</strong> dan
+                    <strong>web security</strong>. Berkomitmen menerapkan praktik keamanan siber secara
+                    etis dan bertanggung jawab.
+                </p>
+
+                <div class="hero-chips animate-in delay-3">
+                    <span class="hero-chip" data-accent="violet">🛡️ Ethical Hacker</span>
+                    <span class="hero-chip" data-accent="cyan">🌐 Network Admin</span>
+                    <span class="hero-chip" data-accent="lime">💻 Programmer</span>
+                    <span class="hero-chip" data-accent="amber">🚩 CTF Player</span>
+                    <span class="hero-chip" data-accent="rose">🐞 Bug Hunter</span>
+                </div>
+
+                <div class="hero-stats animate-in delay-4">
+                    <div class="hero-stat" data-accent="amber">
+                        <div class="stat-value"><span class="counter" data-target="2">0</span><small>×</small></div>
+                        <div class="stat-label">LKS Jakarta Timur</div>
+                    </div>
+                    <div class="hero-stat" data-accent="cyan">
+                        <div class="stat-value"><span class="counter" data-target="9">0</span></div>
+                        <div class="stat-label">Sertifikasi</div>
+                    </div>
+                    <div class="hero-stat" data-accent="rose">
+                        <div class="stat-value"><span class="counter" data-target="1">0</span></div>
+                        <div class="stat-label">Bug Bounty</div>
+                    </div>
+                    <div class="hero-stat" data-accent="emerald">
+                        <div class="stat-value"><span class="counter" data-target="2">0</span></div>
+                        <div class="stat-label">Kepemimpinan</div>
+                    </div>
+                </div>
+
+                <div class="hero-cta animate-in delay-5">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Lihat Proyek Saya</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="assets/CV Ikhsan Rasyid Rabbani 2026.pdf" class="btn btn-secondary" download>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M21 15V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V15M17 8L12 3M12 3L7 8M12 3V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Unduh CV Lengkap</span>
+                    </a>
+                    <a href="#certifications" class="btn btn-ghost">
+                        <span>🏅 9 Sertifikat</span>
+                    </a>
+                </div>
+
+                <div class="hero-quicklinks animate-in delay-5">
+                    <a href="mailto:ikhsanrasyidrabbani@gmail.com" class="quick-pill" data-accent="red">📧 Email</a>
+                    <a href="https://github.com/Suzumecan" target="_blank" rel="noopener noreferrer" class="quick-pill" data-accent="violet">🐙 GitHub</a>
+                    <a href="https://www.linkedin.com/in/ikhsan-rasyid-rabbani-627b84371" target="_blank" rel="noopener noreferrer" class="quick-pill" data-accent="blue">💼 LinkedIn</a>
+                    <a href="https://www.instagram.com/ikhsan.rasyid__" target="_blank" rel="noopener noreferrer" class="quick-pill" data-accent="rose">📷 Instagram</a>
+                </div>
+
+                <div class="scroll-indicator animate-in delay-6">
+                    <div class="mouse"><div class="wheel"></div></div>
+                    <span>Scroll ke bawah</span>
                 </div>
             </div>
 
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary">
-                    🚀 View My Work
-                </a>
-                <a href="assets/CV Ikhsan Rasyid Rabbani 2026.pdf" class="btn btn-secondary" download>
-                    📑Download CV
-                </a>
+            <div class="hero-visual animate-in delay-3">
+                <div class="profile-card">
+                    <div class="profile-glow" aria-hidden="true"></div>
+                    <div class="profile-card-inner">
+                        <div class="profile-ring" aria-hidden="true"></div>
+                        <div class="profile-image">
+                            <img src="assets/WhatsApp Image 2026-05-22 at 10.41.00.jpeg" alt="Foto Ikhsan Rasyid Rabbani" width="300" height="300">
+                            <div class="profile-overlay"></div>
+                            <span class="profile-live"><span class="status-dot"></span> Online</span>
+                        </div>
+                        <div class="profile-info">
+                            <div class="profile-name">Ikhsan Rasyid Rabbani</div>
+                            <div class="profile-role">Cyber Security Enthusiast</div>
+                            <div class="profile-location">📍 Duren Sawit, Jakarta Timur</div>
+                        </div>
+                        <div class="profile-badges">
+                            <span class="badge badge-success">✓ Verified</span>
+                            <span class="badge badge-blue">Ethical Hacker</span>
+                            <span class="badge badge-amber">SMKN 69</span>
+                        </div>
+                        <div class="profile-meta">
+                            <div class="pm-row"><b>Jurusan</b><span>SIJA</span></div>
+                            <div class="pm-row"><b>Angkatan</b><span>2024 — 2028</span></div>
+                            <div class="pm-row"><b>Fokus</b><span>Offensive Security</span></div>
+                        </div>
+                        <div class="profile-bars">
+                            <div class="pm-bar" data-accent="cyan"><label>Web Security</label><div class="mini-bar"><i data-progress="78"></i></div></div>
+                            <div class="pm-bar" data-accent="lime"><label>Linux</label><div class="mini-bar"><i data-progress="82"></i></div></div>
+                            <div class="pm-bar" data-accent="amber"><label>Networking</label><div class="mini-bar"><i data-progress="85"></i></div></div>
+                        </div>
+                    </div>
+                    <div class="floating-element fe-1" data-accent="violet">🛡️ Security</div>
+                    <div class="floating-element fe-2" data-accent="cyan">💻 Code</div>
+                    <div class="floating-element fe-3" data-accent="emerald">🌐 Network</div>
+                    <div class="floating-element fe-4" data-accent="rose">🔐 Privacy</div>
+                    <div class="floating-element fe-5" data-accent="amber">🚩 CTF</div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
+    <!-- ══════════════════ MARQUEE STRIP ══════════════════ -->
+    <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track" data-marquee>
+            <span class="mq-item" data-accent="violet">Nmap</span>
+            <span class="mq-item" data-accent="cyan">Wireshark</span>
+            <span class="mq-item" data-accent="lime">Burp Suite</span>
+            <span class="mq-item" data-accent="amber">SQLMap</span>
+            <span class="mq-item" data-accent="rose">Hydra</span>
+            <span class="mq-item" data-accent="emerald">Nuclei</span>
+            <span class="mq-item" data-accent="orange">Katana</span>
+            <span class="mq-item" data-accent="magenta">Metasploit</span>
+            <span class="mq-item" data-accent="blue">Snort</span>
+            <span class="mq-item" data-accent="teal">Kali Linux</span>
+            <span class="mq-item" data-accent="indigo">Ubuntu</span>
+            <span class="mq-item" data-accent="red">Debian</span>
+            <span class="mq-item" data-accent="violet">Apache2</span>
+            <span class="mq-item" data-accent="cyan">Nginx</span>
+            <span class="mq-item" data-accent="lime">Docker</span>
+            <span class="mq-item" data-accent="amber">PHP</span>
+            <span class="mq-item" data-accent="rose">Cisco Packet Tracer</span>
+            <span class="mq-item" data-accent="emerald">UFW Firewall</span>
+        </div>
+    </div>
+
+    <!-- ══════════════════ HIGHLIGHT STRIP ══════════════════ -->
+    <div class="highlight-strip">
+        <div class="container">
+            <div class="hs-grid">
+                <div class="hs-item reveal" data-accent="amber" data-delay="0">
+                    <span class="hs-emoji">🥉</span>
+                    <div><b>Juara 3 CTF Nasional</b><small>C.O.D.E Telkom University Surabaya</small></div>
+                </div>
+                <div class="hs-item reveal" data-accent="cyan" data-delay="80">
+                    <span class="hs-emoji">🎓</span>
+                    <div><b>2× Wakil Sekolah LKS</b><small>Cyber Security Jakarta Timur 1</small></div>
+                </div>
+                <div class="hs-item reveal" data-accent="rose" data-delay="160">
+                    <span class="hs-emoji">🐞</span>
+                    <div><b>Bug Bounty Pertama</b><small>E-Learning SMKN 69 Jakarta</small></div>
+                </div>
+                <div class="hs-item reveal" data-accent="emerald" data-delay="240">
+                    <span class="hs-emoji">👑</span>
+                    <div><b>2 Ketua Ekstrakurikuler</b><small>IT-Club &amp; PIK-R</small></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════════════ ABOUT ══════════════════ -->
     <section id="about" class="about">
         <div class="container">
             <div class="section-header reveal">
-                <h2>Tentang Saya</h2>
+                <span class="section-tag" data-accent="indigo">Tentang Saya</span>
+                <h2 class="section-title">Mengenal Lebih Dekat<br><span class="gradient-text">Perjalanan Saya</span></h2>
                 <div class="section-line"></div>
-                <p>Mengenal lebih dekat perjalanan saya di dunia Cyber Security</p>
+                <p class="section-desc">Siswa SMK yang belajar mandiri, suka berbagi ilmu, dan serius menjaga etika dalam keamanan siber</p>
             </div>
 
             <div class="about-grid">
-                <div class="about-image reveal">
-                    <div class="about-image-wrapper">
-                        <div class="about-avatar"><img src="assets/WhatsApp Image 2026-05-22 at 10.41.00.jpeg" alt="Foto Ikhsan Rasyid Rabbani"></div>
-                        <div class="floating-badge">🏆 CTF Player</div>
-                        <div class="floating-badge">🐞 Bug Hunter</div>
-                        <div class="floating-badge">🔐 Ethical Hacker</div>
+                <div class="about-visual reveal">
+                    <div class="about-portrait">
+                        <img src="assets/WhatsApp Image 2026-05-22 at 10.41.00.jpeg" alt="Potret Ikhsan Rasyid Rabbani" width="420" height="520">
+                        <span class="portrait-scan" aria-hidden="true"></span>
+                        <span class="portrait-frame" aria-hidden="true"></span>
+                        <div class="portrait-caption">
+                            <b>Ikhsan Rasyid Rabbani</b>
+                            <small>Ethical Hacker in Training</small>
+                        </div>
+                    </div>
+
+                    <div class="about-card-stack">
+                        <div class="about-card card-1" data-accent="violet">
+                            <div class="card-icon">🎯</div>
+                            <h3>Fokus</h3>
+                            <p>Penetration Testing &amp; Web Security</p>
+                        </div>
+                        <div class="about-card card-2" data-accent="cyan">
+                            <div class="card-icon">📚</div>
+                            <h3>Pembelajar</h3>
+                            <p>Cepat belajar hal baru secara mandiri</p>
+                        </div>
+                        <div class="about-card card-3" data-accent="emerald">
+                            <div class="card-icon">⚖️</div>
+                            <h3>Etika</h3>
+                            <p>Keamanan siber secara bertanggung jawab</p>
+                        </div>
+                        <div class="about-card card-4" data-accent="amber">
+                            <div class="card-icon">🤖</div>
+                            <h3>AI Assisted</h3>
+                            <p>Pandai memanfaatkan AI untuk berkarya</p>
+                        </div>
                     </div>
                 </div>
 
                 <div class="about-content reveal">
-                    <h3>Siswa SMK dengan Passion di Cyber Security</h3>
-                    <p>
-                        Saya adalah siswa SMK jurusan <strong>Sistem Informasi Jaringan dan Aplikasi (SIJA)</strong> 
-                        yang memiliki minat kuat di bidang <strong>Cyber Security</strong>, khususnya pada 
-                        <strong>Offensive Security</strong> dan <strong>Ethical Hacking</strong>.
+                    <h3 class="about-heading">Siswa SMK dengan Passion di <span class="gradient-text">Cyber Security</span></h3>
+                    <p class="about-text">
+                        Saya adalah siswa SMK jurusan <strong>Sistem Informasi Jaringan dan Aplikasi (SIJA)</strong>
+                        dengan fokus pada <strong>Cyber Security</strong>, khususnya <strong>penetration testing</strong>
+                        dan <strong>web security</strong>. Saya memiliki pengalaman mengikuti <strong>Capture The Flag (CTF)</strong>
+                        tingkat Junior, mempelajari dasar <strong>bug bounty</strong>, membuat website front-end sederhana,
+                        dan mempelajari backend dengan <strong>PHP</strong>, serta melakukan konfigurasi dan pengamanan
+                        server Linux dalam lingkungan lab.
                     </p>
-                    <p>
-                        Saya aktif mengikuti berbagai kompetisi <strong>Capture The Flag (CTF)</strong> dan 
-                        program <strong>Bug Bounty</strong> untuk mengasah kemampuan dalam mengidentifikasi 
-                        dan melaporkan kerentanan keamanan siber. Dengan semangat belajar tinggi dan terbiasa 
-                        belajar mandiri, saya terus mengembangkan kemampuan dalam analisis kerentanan sistem, 
-                        hardening server, dan implementasi keamanan jaringan secara etis dan bertanggung jawab.
+                    <p class="about-text">
+                        Saya cepat belajar hal baru secara mandiri dan berkomitmen menerapkan praktik keamanan siber
+                        secara <strong>etis</strong> dan <strong>bertanggung jawab</strong>. Saya pribadi yang
+                        <strong>rendah hati</strong> dan <strong>gemar berbagi ilmu</strong>, semangat dan mandiri
+                        dalam mencari ilmu, memiliki kemampuan pemecahan masalah dan manajemen waktu yang baik,
+                        <strong>disiplin, bertanggung jawab, dan berintegritas</strong>. Serta berjiwa kepemimpinan
+                        dengan kemampuan <strong>public speaking</strong>.
                     </p>
 
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <div class="stat-number">5+</div>
-                            <div class="stat-label">Sertifikasi</div>
+                    <div class="about-highlights">
+                        <div class="highlight-item" data-accent="amber">
+                            <div class="highlight-icon">🏆</div>
+                            <div class="highlight-content">
+                                <h4>Peserta LKS 2x</h4>
+                                <p>Wakil SMKN 69 Jakarta di LKS Cyber Security Jakarta Timur 2025 &amp; 2026</p>
+                            </div>
                         </div>
-                        <div class="stat-item">
-                            <div class="stat-number">7+</div>
-                            <div class="stat-label">CTF Events</div>
+                        <div class="highlight-item" data-accent="rose">
+                            <div class="highlight-icon">🐞</div>
+                            <div class="highlight-content">
+                                <h4>Bug Bounty Pertama</h4>
+                                <p>Berhasil menemukan celah di Website E-Learning SMKN 69 Jakarta</p>
+                            </div>
                         </div>
-                        <div class="stat-item">
-                            <div class="stat-number">3 JP</div>
-                            <div class="stat-label">Training Hours</div>
+                        <div class="highlight-item" data-accent="emerald">
+                            <div class="highlight-icon">👥</div>
+                            <div class="highlight-content">
+                                <h4>Kepemimpinan Aktif</h4>
+                                <p>Ketua IT-Club &amp; Ketua PIK-R SMKN 69 Jakarta</p>
+                            </div>
                         </div>
+                        <div class="highlight-item" data-accent="cyan">
+                            <div class="highlight-icon">🎤</div>
+                            <div class="highlight-content">
+                                <h4>Public Speaking</h4>
+                                <p>Aktif dalam seminar, webinar, dan berbagi ilmu IT</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item" data-accent="violet">
+                            <div class="highlight-icon">🥉</div>
+                            <div class="highlight-content">
+                                <h4>Juara 3 CTF Nasional</h4>
+                                <p>CODE Challenge HIMATISI Telkom University Surabaya</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item" data-accent="lime">
+                            <div class="highlight-icon">🤖</div>
+                            <div class="highlight-content">
+                                <h4>Memanfaatkan AI</h4>
+                                <p>Memakai AI untuk mempercepat belajar dan membuat karya</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-traits">
+                        <span class="trait-tag" data-accent="violet">🤝 Rendah Hati</span>
+                        <span class="trait-tag" data-accent="indigo">📖 Gemar Berbagi Ilmu</span>
+                        <span class="trait-tag" data-accent="blue">🔥 Semangat</span>
+                        <span class="trait-tag" data-accent="cyan">🧭 Mandiri</span>
+                        <span class="trait-tag" data-accent="teal">🧩 Problem Solving</span>
+                        <span class="trait-tag" data-accent="emerald">⏰ Manajemen Waktu</span>
+                        <span class="trait-tag" data-accent="lime">⚖️ Berintegritas</span>
+                        <span class="trait-tag" data-accent="amber">🎯 Disiplin</span>
+                        <span class="trait-tag" data-accent="orange">👑 Leadership</span>
+                        <span class="trait-tag" data-accent="rose">🎤 Public Speaking</span>
+                        <span class="trait-tag" data-accent="magenta">🇮🇩 Bahasa Indonesia</span>
+                        <span class="trait-tag" data-accent="red">🇬🇧 Inggris Pasif</span>
+                    </div>
+
+                    <div class="lang-block">
+                        <h4 class="mini-heading">Kemampuan Bahasa</h4>
+                        <div class="lang-row" data-accent="emerald">
+                            <div class="lang-head"><span>🇮🇩 Bahasa Indonesia</span><b>Aktif — lisan &amp; tulis</b></div>
+                            <div class="progress-bar"><div class="progress-fill" data-progress="100"></div></div>
+                            <small>Bersertifikat UKBI: 7 Agustus 2026 – 8 September 2028</small>
+                        </div>
+                        <div class="lang-row" data-accent="blue">
+                            <div class="lang-head"><span>🇬🇧 Bahasa Inggris</span><b>Pasif</b></div>
+                            <div class="progress-bar"><div class="progress-fill" data-progress="60"></div></div>
+                            <small>Membaca dokumentasi teknis dan materi belajar</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="stats-section reveal">
+                <h3 class="mini-heading center">Angka Perjalanan Saya</h3>
+                <div class="stats-grid">
+                    <div class="stat-box" data-accent="amber">
+                        <div class="stat-icon">🎓</div>
+                        <div class="stat-number"><span class="counter" data-target="2">0</span>x</div>
+                        <div class="stat-title">Peserta LKS</div>
+                        <div class="stat-desc">Cyber Security Jakarta Timur</div>
+                    </div>
+                    <div class="stat-box" data-accent="cyan">
+                        <div class="stat-icon">📜</div>
+                        <div class="stat-number"><span class="counter" data-target="9">0</span></div>
+                        <div class="stat-title">Sertifikasi</div>
+                        <div class="stat-desc">Pelatihan &amp; Kompetisi</div>
+                    </div>
+                    <div class="stat-box" data-accent="rose">
+                        <div class="stat-icon">🐞</div>
+                        <div class="stat-number"><span class="counter" data-target="1">0</span></div>
+                        <div class="stat-title">Bug Bounty</div>
+                        <div class="stat-desc">Responsible Disclosure</div>
+                    </div>
+                    <div class="stat-box" data-accent="emerald">
+                        <div class="stat-icon">👑</div>
+                        <div class="stat-number"><span class="counter" data-target="2">0</span></div>
+                        <div class="stat-title">Kepemimpinan</div>
+                        <div class="stat-desc">Ketua Ekstrakurikuler</div>
+                    </div>
+                    <div class="stat-box" data-accent="violet">
+                        <div class="stat-icon">🚩</div>
+                        <div class="stat-number"><span class="counter" data-target="5">0</span></div>
+                        <div class="stat-title">Kompetisi CTF</div>
+                        <div class="stat-desc">Tingkat Nasional</div>
+                    </div>
+                    <div class="stat-box" data-accent="lime">
+                        <div class="stat-icon">🥉</div>
+                        <div class="stat-number"><span class="counter" data-target="1">0</span></div>
+                        <div class="stat-title">Podium Juara</div>
+                        <div class="stat-desc">Juara 3 CTF Nasional</div>
+                    </div>
+                    <div class="stat-box" data-accent="orange">
+                        <div class="stat-icon">🐧</div>
+                        <div class="stat-number"><span class="counter" data-target="3">0</span></div>
+                        <div class="stat-title">Distro Linux</div>
+                        <div class="stat-desc">Kali · Ubuntu · Debian</div>
+                    </div>
+                    <div class="stat-box" data-accent="magenta">
+                        <div class="stat-icon">📅</div>
+                        <div class="stat-number">2028</div>
+                        <div class="stat-title">Lulus SMK</div>
+                        <div class="stat-desc">Target Pendidikan</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- ══════════════════ SERVICES ══════════════════ -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-accent="blue">Apa Yang Saya Kerjakan</span>
+                <h2 class="section-title">Bidang Yang Bisa <span class="gradient-text">Saya Bantu</span></h2>
+                <div class="section-line"></div>
+                <p class="section-desc">Semua pengujian dilakukan di lingkungan lab atau dengan izin pemilik sistem</p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card reveal" data-accent="violet" data-delay="0">
+                    <span class="service-no">01</span>
+                    <div class="service-icon">🛡️</div>
+                    <h3>Web Security Testing</h3>
+                    <p>Menguji aplikasi web untuk menemukan kerentanan seperti SQL Injection, XSS, dan lemahnya kontrol akses, lalu menyusun laporan yang bisa ditindaklanjuti.</p>
+                    <ul class="service-list">
+                        <li>OWASP Top 10</li>
+                        <li>Burp Suite &amp; SQLMap</li>
+                        <li>Laporan temuan</li>
+                    </ul>
+                    <div class="service-tags"><span>Bug Bounty</span><span>VAPT</span></div>
+                </article>
+
+                <article class="service-card reveal" data-accent="cyan" data-delay="90">
+                    <span class="service-no">02</span>
+                    <div class="service-icon">🐧</div>
+                    <h3>Linux Server Hardening</h3>
+                    <p>Konfigurasi dan pengamanan server Ubuntu/Debian: web server, DNS, SSH, firewall, serta pembatasan layanan yang tidak diperlukan.</p>
+                    <ul class="service-list">
+                        <li>Apache2 &amp; Nginx</li>
+                        <li>UFW Firewall &amp; SSH</li>
+                        <li>Snort IDS</li>
+                    </ul>
+                    <div class="service-tags"><span>Ubuntu</span><span>Debian</span></div>
+                </article>
+
+                <article class="service-card reveal" data-accent="emerald" data-delay="180">
+                    <span class="service-no">03</span>
+                    <div class="service-icon">🌐</div>
+                    <h3>Instalasi &amp; Konfigurasi Jaringan</h3>
+                    <p>Membangun dan mensimulasikan topologi LAN/WAN, mengatur pengalamatan, routing, dan memastikan konektivitas berjalan sesuai rancangan.</p>
+                    <ul class="service-list">
+                        <li>Cisco Packet Tracer</li>
+                        <li>LAN / WAN setup</li>
+                        <li>Simulasi topologi</li>
+                    </ul>
+                    <div class="service-tags"><span>Networking</span><span>Routing</span></div>
+                </article>
+
+                <article class="service-card reveal" data-accent="amber" data-delay="270">
+                    <span class="service-no">04</span>
+                    <div class="service-icon">💻</div>
+                    <h3>Pembuatan Website</h3>
+                    <p>Membangun front end sederhana, mempelajari backend dengan PHP, dan melakukan deploy web menggunakan Docker agar lingkungan konsisten.</p>
+                    <ul class="service-list">
+                        <li>HTML · CSS · JavaScript</li>
+                        <li>PHP backend</li>
+                        <li>Docker deployment</li>
+                    </ul>
+                    <div class="service-tags"><span>Front End</span><span>Back End</span></div>
+                </article>
+
+                <article class="service-card reveal" data-accent="rose" data-delay="360">
+                    <span class="service-no">05</span>
+                    <div class="service-icon">🎤</div>
+                    <h3>Berbagi Ilmu &amp; Fasilitasi</h3>
+                    <p>Menjadi fasilitator kegiatan IT Club, membuat event kompetisi internal, dan mengisi kegiatan seminar/webinar sebagai bentuk berbagi ilmu.</p>
+                    <ul class="service-list">
+                        <li>Mentoring teman sebaya</li>
+                        <li>Event kompetisi</li>
+                        <li>Public speaking</li>
+                    </ul>
+                    <div class="service-tags"><span>IT-Club</span><span>PIK-R</span></div>
+                </article>
+
+                <article class="service-card reveal" data-accent="magenta" data-delay="450">
+                    <span class="service-no">06</span>
+                    <div class="service-icon">🚩</div>
+                    <h3>Latihan CTF &amp; Riset</h3>
+                    <p>Berlatih menyelesaikan tantangan web, kripto, forensik, dan misc untuk mengasah cara berpikir analitis dalam memecahkan masalah keamanan.</p>
+                    <ul class="service-list">
+                        <li>5 kompetisi CTF</li>
+                        <li>Juara 3 nasional</li>
+                        <li>Belajar otodidak</li>
+                    </ul>
+                    <div class="service-tags"><span>CTF</span><span>Research</span></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ JOURNEY ══════════════════ -->
+    <section id="journey" class="journey">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-accent="cyan">Perjalanan</span>
+                <h2 class="section-title">Jejak <span class="gradient-text">Pendidikan &amp; Karir</span></h2>
+                <div class="section-line"></div>
+                <p class="section-desc">Perjalanan saya dari SD hingga SMK dalam menuntut ilmu</p>
+            </div>
+
+            <div class="journey-timeline">
+                <div class="timeline-line"></div>
+
+                <div class="journey-item reveal" data-accent="violet">
+                    <div class="journey-dot"></div>
+                    <div class="journey-card">
+                        <div class="journey-year">2014 - 2021</div>
+                        <div class="journey-type">Pendidikan Dasar</div>
+                        <h3>SDN Malaka Sari 04 Jakarta</h3>
+                        <p>Memulai perjalanan pendidikan dasar dan membangun fondasi awal belajar di wilayah Jakarta.</p>
+                        <div class="journey-tags">
+                            <span>📚 Pendidikan Dasar</span>
+                            <span>🏫 Jakarta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="journey-item reveal" data-accent="blue">
+                    <div class="journey-dot"></div>
+                    <div class="journey-card">
+                        <div class="journey-year">2021 - 2024</div>
+                        <div class="journey-type">Pendidikan Menengah</div>
+                        <h3>SMPN 213 Jakarta</h3>
+                        <p>Melanjutkan pendidikan menengah pertama dan mulai mengembangkan minat pada teknologi.</p>
+                        <div class="journey-tags">
+                            <span>📚 SMP</span>
+                            <span>🏫 Jakarta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="journey-item reveal" data-accent="cyan">
+                    <div class="journey-dot"></div>
+                    <div class="journey-card featured">
+                        <div class="journey-year">2024 - 2028</div>
+                        <div class="journey-type">Pendidikan Kejuruan</div>
+                        <h3>SMKN 69 Jakarta</h3>
+                        <h4>Jurusan Sistem Informasi Jaringan dan Aplikasi (SIJA)</h4>
+                        <p>
+                            Mendalami bidang IT secara profesional dengan fokus pada jaringan komputer,
+                            keamanan siber, dan pengembangan aplikasi. Aktif dalam berbagai kegiatan
+                            ekstrakurikuler dan kompetisi tingkat regional.
+                        </p>
+                        <div class="journey-tags">
+                            <span>🎓 SMK SIJA</span>
+                            <span>💻 IT Focus</span>
+                            <span>🛡️ Cyber Security</span>
+                            <span>🌐 Networking</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="journey-item reveal" data-accent="lime">
+                    <div class="journey-dot"></div>
+                    <div class="journey-card future">
+                        <div class="journey-year">2028+</div>
+                        <div class="journey-type">Masa Depan</div>
+                        <h3>Masa Depan Cyber Security</h3>
+                        <p>
+                            Berencana melanjutkan karir sebagai Penetration Testing Professional,
+                            Security Consultant, atau melanjutkan pendidikan tinggi di bidang Cyber Security.
+                        </p>
+                        <div class="journey-tags">
+                            <span>🚀 Future Goal</span>
+                            <span>🎯 Career Path</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Milestone Timeline -->
+            <div class="milestone-block reveal">
+                <h3 class="mini-heading center">Milestone Penting</h3>
+                <div class="milestone-track">
+                    <div class="milestone" data-accent="emerald">
+                        <span class="ms-year">2025</span>
+                        <span class="ms-dot"></span>
+                        <b>Ketua PIK-R</b>
+                        <small>Memimpin edukasi kesehatan mental &amp; reproduksi</small>
+                    </div>
+                    <div class="milestone" data-accent="cyan">
+                        <span class="ms-year">2025</span>
+                        <span class="ms-dot"></span>
+                        <b>LKS Pertama</b>
+                        <small>Mewakili SMKN 69 di Jakarta Timur 1</small>
+                    </div>
+                    <div class="milestone" data-accent="violet">
+                        <span class="ms-year">Des 2025</span>
+                        <span class="ms-dot"></span>
+                        <b>DigiUp Certified</b>
+                        <small>Cyber Security Officer — 26 JP</small>
+                    </div>
+                    <div class="milestone" data-accent="rose">
+                        <span class="ms-year">2026</span>
+                        <span class="ms-dot"></span>
+                        <b>Bug Bounty Pertama</b>
+                        <small>E-Learning SMKN 69 Jakarta</small>
+                    </div>
+                    <div class="milestone" data-accent="amber">
+                        <span class="ms-year">2026</span>
+                        <span class="ms-dot"></span>
+                        <b>LKS Kedua</b>
+                        <small>Kembali mewakili sekolah</small>
+                    </div>
+                    <div class="milestone" data-accent="orange">
+                        <span class="ms-year">2026</span>
+                        <span class="ms-dot"></span>
+                        <b>Ketua IT-Club</b>
+                        <small>Fasilitator &amp; pembuat event kompetisi</small>
+                    </div>
+                    <div class="milestone" data-accent="lime">
+                        <span class="ms-year">Okt 2026</span>
+                        <span class="ms-dot"></span>
+                        <b>Juara 3 CTF</b>
+                        <small>CODE Challenge Telkom University</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ SKILLS ══════════════════ -->
     <section id="skills" class="skills">
         <div class="container">
             <div class="section-header reveal">
-                <h2>Skills & Tools</h2>
+                <span class="section-tag" data-accent="teal">Keahlian</span>
+                <h2 class="section-title">Skill &amp; <span class="gradient-text">Kompetensi Teknis</span></h2>
                 <div class="section-line"></div>
-                <p>Teknologi dan tools yang saya kuasai dalam dunia Cyber Security</p>
+                <p class="section-desc">Teknologi dan tools yang saya kuasai dalam dunia Cyber Security</p>
             </div>
 
-            <div class="skills-grid">
-                <div class="skill-card reveal">
-                    <div class="skill-icon">🛡️</div>
-                    <h3>Security Tools</h3>
-                    <p>Tools profesional untuk penetration testing dan vulnerability assessment</p>
+            <!-- Gauges -->
+            <div class="gauge-row reveal">
+                <div class="gauge" data-accent="rose" style="--val:75">
+                    <div class="gauge-ring"><div class="gauge-inner"><span class="counter" data-target="75">0</span><i>%</i></div></div>
+                    <h4>Penetration Testing</h4><small>Bug Hunter</small>
+                </div>
+                <div class="gauge" data-accent="emerald" style="--val:85">
+                    <div class="gauge-ring"><div class="gauge-inner"><span class="counter" data-target="85">0</span><i>%</i></div></div>
+                    <h4>Networking</h4><small>LAN / WAN</small>
+                </div>
+                <div class="gauge" data-accent="orange" style="--val:80">
+                    <div class="gauge-ring"><div class="gauge-inner"><span class="counter" data-target="80">0</span><i>%</i></div></div>
+                    <h4>Linux</h4><small>Kali · Ubuntu · Debian</small>
+                </div>
+                <div class="gauge" data-accent="cyan" style="--val:70">
+                    <div class="gauge-ring"><div class="gauge-inner"><span class="counter" data-target="70">0</span><i>%</i></div></div>
+                    <h4>Web Development</h4><small>Front End &amp; PHP</small>
+                </div>
+                <div class="gauge" data-accent="violet" style="--val:95">
+                    <div class="gauge-ring"><div class="gauge-inner"><span class="counter" data-target="95">0</span><i>%</i></div></div>
+                    <h4>Soft Skills</h4><small>Leadership</small>
+                </div>
+                <div class="gauge" data-accent="amber" style="--val:90">
+                    <div class="gauge-ring"><div class="gauge-inner"><span class="counter" data-target="90">0</span><i>%</i></div></div>
+                    <h4>Microsoft Office</h4><small>Word &amp; Excel</small>
+                </div>
+            </div>
+
+            <!-- Skill Tabs -->
+            <div class="skill-tabs reveal" role="tablist" aria-label="Kategori keahlian">
+                <button class="skill-tab active" type="button" role="tab" aria-selected="true"  data-tab="all"      data-accent="violet">Semua</button>
+                <button class="skill-tab" type="button" role="tab" aria-selected="false" data-tab="security" data-accent="rose">Security</button>
+                <button class="skill-tab" type="button" role="tab" aria-selected="false" data-tab="system"   data-accent="orange">System &amp; Network</button>
+                <button class="skill-tab" type="button" role="tab" aria-selected="false" data-tab="dev"      data-accent="cyan">Development</button>
+                <button class="skill-tab" type="button" role="tab" aria-selected="false" data-tab="soft"     data-accent="emerald">Soft Skills</button>
+            </div>
+
+            <div class="skills-grid" id="skillsGrid">
+                <!-- Skill Card 1 -->
+                <div class="skill-card reveal" data-accent="amber" data-group="soft">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><div class="skill-icon">📊</div></div>
+                        <div class="skill-info">
+                            <h3>Microsoft Office</h3>
+                            <p class="skill-subtitle">Word &amp; Excel</p>
+                        </div>
+                        <span class="skill-level">Mahir</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-bar"><div class="progress-fill" data-progress="90"></div></div>
+                        <span class="progress-value">90%</span>
+                    </div>
                     <div class="skill-tags">
-                        <span class="skill-tag">Nmap</span>
-                        <span class="skill-tag">Wireshark</span>
-                        <span class="skill-tag">SQLMap</span>
-                        <span class="skill-tag">Hydra</span>
-                        <span class="skill-tag">Burp Suite</span>
-                        <span class="skill-tag">Nuclei</span>
-                        <span class="skill-tag">Katana</span>
-                        <span class="skill-tag">Metasploit</span>
+                        <span class="skill-tag">Microsoft Word</span>
+                        <span class="skill-tag">Microsoft Excel</span>
+                        <span class="skill-tag">Dokumentasi</span>
                     </div>
                 </div>
 
-                <div class="skill-card reveal">
-                    <div class="skill-icon">🖥️</div>
-                    <h3>Systems & Servers</h3>
-                    <p>Pengelolaan sistem operasi dan server dengan fokus keamanan</p>
+                <!-- Skill Card 2 -->
+                <div class="skill-card reveal" data-accent="rose" data-group="security">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><div class="skill-icon">🐞</div></div>
+                        <div class="skill-info">
+                            <h3>Penetration Testing</h3>
+                            <p class="skill-subtitle">Bug Hunter</p>
+                        </div>
+                        <span class="skill-level">Berkembang</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-bar"><div class="progress-fill" data-progress="75"></div></div>
+                        <span class="progress-value">75%</span>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Bug Bounty</span>
+                        <span class="skill-tag">Vulnerability Assessment</span>
+                        <span class="skill-tag">OWASP Top 10</span>
+                        <span class="skill-tag">Ethical Hacking</span>
+                    </div>
+                </div>
+
+                <!-- Skill Card 3 -->
+                <div class="skill-card reveal" data-accent="emerald" data-group="system">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><div class="skill-icon">🌐</div></div>
+                        <div class="skill-info">
+                            <h3>Instalasi &amp; Konfigurasi Jaringan</h3>
+                            <p class="skill-subtitle">LAN/WAN</p>
+                        </div>
+                        <span class="skill-level">Mahir</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-bar"><div class="progress-fill" data-progress="85"></div></div>
+                        <span class="progress-value">85%</span>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">LAN Configuration</span>
+                        <span class="skill-tag">WAN</span>
+                        <span class="skill-tag">Cisco Packet Tracer</span>
+                        <span class="skill-tag">Network Simulation</span>
+                    </div>
+                </div>
+
+                <!-- Skill Card 4 -->
+                <div class="skill-card reveal" data-accent="orange" data-group="system">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><div class="skill-icon">🐧</div></div>
+                        <div class="skill-info">
+                            <h3>Dasar Linux</h3>
+                            <p class="skill-subtitle">Kali Linux, Ubuntu, Debian</p>
+                        </div>
+                        <span class="skill-level">Mahir</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-bar"><div class="progress-fill" data-progress="80"></div></div>
+                        <span class="progress-value">80%</span>
+                    </div>
                     <div class="skill-tags">
                         <span class="skill-tag">Kali Linux</span>
                         <span class="skill-tag">Ubuntu Server</span>
-                        <span class="skill-tag">Apache2</span>
-                        <span class="skill-tag">Nginx</span>
-                        <span class="skill-tag">UFW Firewall</span>
-                        <span class="skill-tag">Server Hardening</span>
+                        <span class="skill-tag">Debian</span>
+                        <span class="skill-tag">Command Line</span>
+                        <span class="skill-tag">Security Tools</span>
+                        <span class="skill-tag">Web Server</span>
+                        <span class="skill-tag">DNS Server</span>
+                        <span class="skill-tag">SSH</span>
                     </div>
                 </div>
 
-                <div class="skill-card reveal">
-                    <div class="skill-icon">🎯</div>
-                    <h3>Core Competencies</h3>
-                    <p>Kemampuan inti dalam offensive security dan ethical hacking</p>
+                <!-- Skill Card 5 -->
+                <div class="skill-card reveal" data-accent="cyan" data-group="dev">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><div class="skill-icon">💻</div></div>
+                        <div class="skill-info">
+                            <h3>Pembuatan Website</h3>
+                            <p class="skill-subtitle">Front End &amp; Back End</p>
+                        </div>
+                        <span class="skill-level">Berkembang</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-bar"><div class="progress-fill" data-progress="70"></div></div>
+                        <span class="progress-value">70%</span>
+                    </div>
                     <div class="skill-tags">
-                        <span class="skill-tag">CTF Competitions</span>
-                        <span class="skill-tag">Bug Bounty</span>
-                        <span class="skill-tag">Vulnerability Assessment</span>
-                        <span class="skill-tag">Network Security</span>
-                        <span class="skill-tag">Ethical Hacking</span>
-                        <span class="skill-tag">CIA Triad</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">Docker Deployment</span>
+                        <span class="skill-tag">Memanfaatkan AI</span>
                     </div>
                 </div>
 
-                <div class="skill-card reveal">
-                    <div class="skill-icon">📚</div>
-                    <h3>Knowledge Areas</h3>
-                    <p>Pengetahuan teoritis dan praktis dalam keamanan siber</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Security Assessment</span>
-                        <span class="skill-tag">Defense in Depth</span>
-                        <span class="skill-tag">Access Control</span>
-                        <span class="skill-tag">Threat Analysis</span>
-                        <span class="skill-tag">Incident Response</span>
+                <!-- Skill Card 6 -->
+                <div class="skill-card reveal" data-accent="violet" data-group="soft">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><div class="skill-icon">🤝</div></div>
+                        <div class="skill-info">
+                            <h3>Soft Skills</h3>
+                            <p class="skill-subtitle">Personal &amp; Professional</p>
+                        </div>
+                        <span class="skill-level">Kuat</span>
                     </div>
-                </div>
-
-                <div class="skill-card reveal">
-                    <div class="skill-icon">🌐</div>
-                    <h3>Web Security</h3>
-                    <p>Keamanan aplikasi web dan identifikasi kerentanan web</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">OWASP Top 10</span>
-                        <span class="skill-tag">SQL Injection</span>
-                        <span class="skill-tag">XSS</span>
-                        <span class="skill-tag">CSRF</span>
-                        <span class="skill-tag">Burp Suite</span>
+                    <div class="skill-progress">
+                        <div class="progress-bar"><div class="progress-fill" data-progress="95"></div></div>
+                        <span class="progress-value">95%</span>
                     </div>
-                </div>
-
-                <div class="skill-card reveal">
-                    <div class="skill-icon">🤝</div>
-                    <h3>Soft Skills</h3>
-                    <p>Kemampuan interpersonal dan profesional</p>
                     <div class="skill-tags">
+                        <span class="skill-tag">Rendah Hati</span>
+                        <span class="skill-tag">Gemar Berbagi</span>
+                        <span class="skill-tag">Semangat Mandiri</span>
                         <span class="skill-tag">Problem Solving</span>
-                        <span class="skill-tag">Critical Thinking</span>
-                        <span class="skill-tag">Self Learning</span>
-                        <span class="skill-tag">Team Collaboration</span>
-                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Time Management</span>
+                        <span class="skill-tag">Disiplin</span>
+                        <span class="skill-tag">Integrity</span>
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Public Speaking</span>
                     </div>
                 </div>
+            </div>
+
+            <!-- Detailed Skill Areas -->
+            <div class="skill-areas reveal">
+                <h3>Area Keahlian Mendalam</h3>
+                <div class="area-grid">
+                    <div class="area-item" data-accent="rose">
+                        <div class="area-icon">🛡️</div>
+                        <h4>Security Tools</h4>
+                        <p>Tools profesional untuk penetration testing dan vulnerability assessment</p>
+                        <div class="area-tags">
+                            <span class="area-tag">Nmap</span>
+                            <span class="area-tag">Wireshark</span>
+                            <span class="area-tag">SQLMap</span>
+                            <span class="area-tag">Hydra</span>
+                            <span class="area-tag">Burp Suite</span>
+                            <span class="area-tag">Nuclei</span>
+                            <span class="area-tag">Katana</span>
+                            <span class="area-tag">Metasploit</span>
+                        </div>
+                    </div>
+
+                    <div class="area-item" data-accent="orange">
+                        <div class="area-icon">🖥️</div>
+                        <h4>Systems &amp; Servers</h4>
+                        <p>Pengelolaan sistem operasi dan server dengan fokus keamanan</p>
+                        <div class="area-tags">
+                            <span class="area-tag">Kali Linux</span>
+                            <span class="area-tag">Ubuntu Server</span>
+                            <span class="area-tag">Apache2</span>
+                            <span class="area-tag">Nginx</span>
+                            <span class="area-tag">UFW Firewall</span>
+                            <span class="area-tag">Server Hardening</span>
+                        </div>
+                    </div>
+
+                    <div class="area-item" data-accent="violet">
+                        <div class="area-icon">🎯</div>
+                        <h4>Core Competencies</h4>
+                        <p>Kemampuan inti dalam offensive security dan ethical hacking</p>
+                        <div class="area-tags">
+                            <span class="area-tag">CTF Competitions</span>
+                            <span class="area-tag">Bug Bounty</span>
+                            <span class="area-tag">Vulnerability Assessment</span>
+                            <span class="area-tag">Network Security</span>
+                            <span class="area-tag">Ethical Hacking</span>
+                            <span class="area-tag">CIA Triad</span>
+                        </div>
+                    </div>
+
+                    <div class="area-item" data-accent="blue">
+                        <div class="area-icon">📚</div>
+                        <h4>Knowledge Areas</h4>
+                        <p>Pengetahuan teoritis dan praktis dalam keamanan siber</p>
+                        <div class="area-tags">
+                            <span class="area-tag">Security Assessment</span>
+                            <span class="area-tag">Defense in Depth</span>
+                            <span class="area-tag">Access Control</span>
+                            <span class="area-tag">Threat Analysis</span>
+                            <span class="area-tag">Incident Response</span>
+                        </div>
+                    </div>
+
+                    <div class="area-item" data-accent="cyan">
+                        <div class="area-icon">🌐</div>
+                        <h4>Web Security</h4>
+                        <p>Keamanan aplikasi web dan identifikasi kerentanan web</p>
+                        <div class="area-tags">
+                            <span class="area-tag">OWASP Top 10</span>
+                            <span class="area-tag">SQL Injection</span>
+                            <span class="area-tag">XSS</span>
+                            <span class="area-tag">CSRF</span>
+                            <span class="area-tag">Burp Suite</span>
+                        </div>
+                    </div>
+
+                    <div class="area-item" data-accent="lime">
+                        <div class="area-icon">🚀</div>
+                        <h4>Deployment</h4>
+                        <p>Deployment aplikasi web modern dengan containerization</p>
+                        <div class="area-tags">
+                            <span class="area-tag">Docker</span>
+                            <span class="area-tag">Docker Compose</span>
+                            <span class="area-tag">Containerization</span>
+                            <span class="area-tag">Deployment Pipeline</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Color Legend -->
+            <div class="color-legend reveal">
+                <span class="cl-title">Kode warna keahlian:</span>
+                <span class="cl-item" data-accent="rose">Offensive Security</span>
+                <span class="cl-item" data-accent="orange">System &amp; Server</span>
+                <span class="cl-item" data-accent="emerald">Networking</span>
+                <span class="cl-item" data-accent="cyan">Web &amp; Development</span>
+                <span class="cl-item" data-accent="violet">Kompetensi Inti</span>
+                <span class="cl-item" data-accent="amber">Produktivitas</span>
             </div>
         </div>
     </section>
 
-    <!-- Certifications Section -->
+    <!-- ══════════════════ EXPERIENCE ══════════════════ -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-accent="emerald">Pengalaman</span>
+                <h2 class="section-title">Pengalaman <span class="gradient-text">Kepemimpinan &amp; Organisasi</span></h2>
+                <div class="section-line"></div>
+                <p class="section-desc">Peran kepemimpinan yang telah membentuk karakter dan kemampuan saya</p>
+            </div>
+
+            <div class="experience-grid">
+                <div class="experience-card reveal" data-accent="rose">
+                    <div class="experience-header">
+                        <div class="experience-icon">👥</div>
+                        <div class="experience-year-badge">2025 - 2026</div>
+                    </div>
+                    <h3>Ketua Ekstrakurikuler PIK-R</h3>
+                    <div class="experience-org">SMKN 69 Jakarta</div>
+                    <p class="experience-desc">
+                        Memberikan Edukasi mengenai kesehatan Mental dan Reproduksi, serta aktif
+                        dalam kegiatan Seminar dan Webinar terkait dengan kesehatan mental dan fisik.
+                        Serta berlatih kepemimpinan dan Public Speaking.
+                    </p>
+                    <div class="experience-skills">
+                        <span class="exp-skill">Leadership</span>
+                        <span class="exp-skill">Public Speaking</span>
+                        <span class="exp-skill">Seminar</span>
+                        <span class="exp-skill">Webinar</span>
+                        <span class="exp-skill">Edukasi Kesehatan</span>
+                    </div>
+                    <div class="experience-foot">
+                        <span class="exp-note">🤝 Terkait sertifikat Konselor Sebaya</span>
+                        <a href="assets/IKHSAN Konselor Sebaya.pdf" target="_blank" rel="noopener noreferrer" class="text-link">Lihat sertifikat →</a>
+                    </div>
+                </div>
+
+                <div class="experience-card reveal" data-accent="cyan">
+                    <div class="experience-header">
+                        <div class="experience-icon">💻</div>
+                        <div class="experience-year-badge">2026 - 2027</div>
+                    </div>
+                    <h3>Ketua Ekstrakurikuler IT-Club</h3>
+                    <div class="experience-org">SMKN 69 Jakarta</div>
+                    <p class="experience-desc">
+                        Memimpin komunitas IT Club di SMKN 69 untuk menghasilkan banyak produk kreatif
+                        serta banyak berbagi ilmu terkait dengan IT Club. Menjadi fasilitator dan membuat
+                        Event kompetisi di IT Club.
+                    </p>
+                    <div class="experience-skills">
+                        <span class="exp-skill">Leadership</span>
+                        <span class="exp-skill">IT Facilitation</span>
+                        <span class="exp-skill">Event Organizer</span>
+                        <span class="exp-skill">Mentoring</span>
+                        <span class="exp-skill">Creative Products</span>
+                    </div>
+                    <div class="experience-foot">
+                        <span class="exp-note">🚩 Fasilitator event kompetisi internal</span>
+                        <a href="#certifications" class="text-link">Lihat pencapaian →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LKS Section -->
+            <div class="lks-showcase reveal" data-accent="amber">
+                <div class="lks-badge">🏆 Prestasi Kebanggaan</div>
+                <h2>Peserta LKS Cyber Security Jakarta Timur</h2>
+                <h3>2025 &amp; 2026</h3>
+                <p>
+                    Saya memiliki pengalaman mengikuti lomba bergengsi LKS Cyber Security Wilayah
+                    Jakarta Timur 1 untuk mewakili sekolah <strong>SMKN 69 Jakarta</strong>, sebanyak
+                    <strong>2 kali lomba</strong>. Di tahun 2025 dan di tahun 2026.
+                </p>
+                <div class="lks-highlights">
+                    <div class="lks-item" data-accent="amber">
+                        <div class="lks-number">2025</div>
+                        <div class="lks-text">Representasi Pertama</div>
+                    </div>
+                    <div class="lks-item" data-accent="orange">
+                        <div class="lks-number">2026</div>
+                        <div class="lks-text">Representasi Kedua</div>
+                    </div>
+                    <div class="lks-item" data-accent="rose">
+                        <div class="lks-number">Tingkat</div>
+                        <div class="lks-text">Jakarta Timur 1</div>
+                    </div>
+                    <div class="lks-item" data-accent="violet">
+                        <div class="lks-number">SMKN 69</div>
+                        <div class="lks-text">Sekolah Yang Diwakili</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bug Bounty Showcase -->
+            <div class="bugbounty-showcase reveal" data-accent="rose">
+                <div class="bugbounty-badge">🐞 Milestone</div>
+                <h2>Mendapatkan Bug Bounty Pertama</h2>
+                <h3>2026</h3>
+                <p>
+                    Saya belajar otodidak mengenai Bug Bounty, lalu saya mendapatkan Bug Bounty
+                    pertama saya di <strong>Website E-Learning SMKN 69 Jakarta</strong>.
+                </p>
+                <div class="bugbounty-process">
+                    <div class="process-step" data-accent="violet">
+                        <div class="step-number">01</div>
+                        <div class="step-title">Belajar Otodidak</div>
+                        <div class="step-desc">Mempelajari konsep bug bounty dari berbagai sumber</div>
+                    </div>
+                    <div class="process-step" data-accent="cyan">
+                        <div class="step-number">02</div>
+                        <div class="step-title">Identifikasi Celah</div>
+                        <div class="step-desc">Menemukan vulnerability di sistem E-Learning sekolah</div>
+                    </div>
+                    <div class="process-step" data-accent="emerald">
+                        <div class="step-number">03</div>
+                        <div class="step-title">Responsible Disclosure</div>
+                        <div class="step-desc">Melaporkan secara etis kepada pihak sekolah</div>
+                    </div>
+                    <div class="process-step" data-accent="amber">
+                        <div class="step-number">04</div>
+                        <div class="step-title">Apresiasi</div>
+                        <div class="step-desc">Mendapatkan apresiasi sebagai bug hunter</div>
+                    </div>
+                </div>
+                <a href="assets/Sertifikat Ikhsan.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary showcase-btn">📄 Lihat Sertifikat Bug Bounty</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ CERTIFICATIONS ══════════════════ -->
     <section id="certifications" class="certifications">
         <div class="container">
             <div class="section-header reveal">
-                <h2>Sertifikasi & Pencapaian</h2>
+                <span class="section-tag" data-accent="lime">Sertifikasi &amp; Pencapaian</span>
+                <h2 class="section-title">Koleksi <span class="gradient-text">Sertifikat Lengkap</span></h2>
                 <div class="section-line"></div>
-                <p>Perjalanan saya dalam mendapatkan sertifikasi dan mengikuti kompetisi</p>
+                <p class="section-desc">Perjalanan saya dalam mendapatkan sertifikasi dan mengikuti kompetisi</p>
             </div>
 
-            <div class="cert-timeline">
-                <div class="cert-item reveal">
-                    <div class="cert-card">
+            <!-- Cert Summary -->
+            <div class="cert-summary reveal">
+                <div class="cs-box" data-accent="lime"><b><span class="counter" data-target="9">0</span></b><span>Total Sertifikat</span></div>
+                <div class="cs-box" data-accent="violet"><b><span class="counter" data-target="2">0</span></b><span>Pelatihan</span></div>
+                <div class="cs-box" data-accent="cyan"><b><span class="counter" data-target="5">0</span></b><span>Kompetisi CTF</span></div>
+                <div class="cs-box" data-accent="amber"><b><span class="counter" data-target="2">0</span></b><span>Prestasi</span></div>
+                <div class="cs-box" data-accent="rose"><b><span class="counter" data-target="1">0</span></b><span>Bug Bounty</span></div>
+                <div class="cs-box" data-accent="emerald"><b><span class="counter" data-target="1">0</span></b><span>Soft Skill</span></div>
+            </div>
+
+            <!-- Cert Toolbar -->
+            <div class="cert-toolbar reveal">
+                <div class="cert-filters" id="certFilters" role="group" aria-label="Filter kategori sertifikat">
+                    <button class="cert-filter active" type="button" data-filter="all"        data-accent="violet">Semua <i>9</i></button>
+                    <button class="cert-filter" type="button" data-filter="pelatihan"  data-accent="indigo">Pelatihan <i>2</i></button>
+                    <button class="cert-filter" type="button" data-filter="kompetisi"  data-accent="cyan">Kompetisi <i>5</i></button>
+                    <button class="cert-filter" type="button" data-filter="prestasi"   data-accent="amber">Prestasi <i>2</i></button>
+                    <button class="cert-filter" type="button" data-filter="bug-bounty" data-accent="rose">Bug Bounty <i>1</i></button>
+                    <button class="cert-filter" type="button" data-filter="soft-skill" data-accent="emerald">Soft Skill <i>1</i></button>
+                    <button class="cert-filter" type="button" data-filter="bahasa"     data-accent="orange">Bahasa <i>1</i></button>
+                </div>
+                <div class="cert-search">
+                    <label class="sr-only" for="certSearch">Cari sertifikat</label>
+                    <input type="search" id="certSearch" placeholder="Cari sertifikat, penyelenggara, atau tahun…" autocomplete="off">
+                    <span class="cert-count" id="certCount">9 ditampilkan</span>
+                </div>
+            </div>
+            <p class="cert-empty" id="certEmpty" hidden>Tidak ada sertifikat yang cocok dengan filter atau kata kunci tersebut.</p>
+
+            <div class="cert-timeline" id="certTimeline">
+                <!-- Sertifikat 1: DigiUp -->
+                <div class="cert-item reveal" data-cat="pelatihan">
+                    <div class="cert-card" data-accent="violet">
+                        <span class="cert-index">01</span>
+                        <span class="cert-kind">Pelatihan</span>
                         <div class="cert-icon">🏆</div>
                         <h3>Peserta Pelatihan Cyber Security Officer</h3>
                         <div class="issuer">Telkom DigiUp 2025</div>
-                        <div class="date"> Desember 2025 | 26 JP | Grade: Certified</div>
+                        <div class="date">📅 Desember 2025 | 26 JP | Grade: Certified</div>
                         <div class="description">
-                            Sertifikasi resmi dari PT TPCC. Mempelajari CIA Triad, Access Control (DAC/MAC/RBAC), 
+                            Sertifikasi resmi dari PT TPCC. Mempelajari CIA Triad, Access Control (DAC/MAC/RBAC),
                             Security Assessment, Defense in Depth, dan Cyber Security Project.
                         </div>
+                        <div class="cert-chips"><span>CIA Triad</span><span>Access Control</span><span>26 JP</span></div>
                         <a href="assets/Sertifikat Ikhsan DigiUp.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn">
                             📄 Lihat Sertifikat
                         </a>
                     </div>
                 </div>
 
-                <div class="cert-item reveal">
-                    <div class="cert-card">
-                        <div class="cert-icon">🎯</div>
+                <!-- Sertifikat 2: CODE Telkom University -->
+                <div class="cert-item reveal" data-cat="kompetisi prestasi">
+                    <div class="cert-card highlight-cert" data-accent="amber">
+                        <span class="cert-index">02</span>
+                        <span class="cert-kind">Prestasi</span>
+                        <div class="cert-icon">🥉</div>
                         <h3>Juara 3 Lomba CTF</h3>
-                        <div class="issuer">Lomba C.O.D.E Telkom University Surabaya </div>
+                        <div class="issuer">Lomba C.O.D.E Telkom University Surabaya</div>
                         <div class="date">📅 6 Juli 2026 - 25 Oktober 2026</div>
                         <div class="description">
                             Dalam Kompetisi Nasional CODE CHALLENGE BIDANG CAPTURE THE FLAG dengan jenjang SMA/SMK yang diselenggarakan oleh Himpunan Mahasiswa Teknologi Informasi (HIMATISI) pada tanggal 6 Juli 2026 – 25 Oktober 2026.
                         </div>
+                        <div class="cert-chips"><span>Nasional</span><span>SMA/SMK</span><span>HIMATISI</span></div>
                         <a href="assets/Ikhsan Rasyid Rabbani.jpg" target="_blank" rel="noopener noreferrer" class="cert-btn">
-                             Lihat Sertifikat
+                            📄 Lihat Sertifikat
                         </a>
                     </div>
                 </div>
 
-                <div class="cert-item reveal">
-                    <div class="cert-card">
+                <!-- Sertifikat 3: POLRI CTF -->
+                <div class="cert-item reveal" data-cat="kompetisi">
+                    <div class="cert-card" data-accent="blue">
+                        <span class="cert-index">03</span>
+                        <span class="cert-kind">Kompetisi</span>
                         <div class="cert-icon">🎯</div>
                         <h3>Peserta POLRI CTF</h3>
                         <div class="issuer">Esports Apolricup 2026</div>
                         <div class="date">📅 8-9 Agustus 2026</div>
                         <div class="description">
-                            Berpartisipasi dalam kompetisi Capture The Flag (CTF) yang diselenggarakan oleh POLRI. 
+                            Berpartisipasi dalam kompetisi Capture The Flag (CTF) yang diselenggarakan oleh POLRI.
                             Mengasah kemampuan dalam berbagai kategori keamanan siber dan problem-solving under pressure.
                         </div>
+                        <div class="cert-chips"><span>CTF</span><span>POLRI</span><span>2026</span></div>
                         <a href="assets/SERTIFIKAT PESERTA_IKHSAN RASYID RABBANI.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn">
-                             Lihat Sertifikat
+                            📄 Lihat Sertifikat
                         </a>
                     </div>
                 </div>
 
-                <div class="cert-item reveal">
-                    <div class="cert-card">
+                <!-- Sertifikat 4: CBC -->
+                <div class="cert-item reveal" data-cat="pelatihan kompetisi">
+                    <div class="cert-card" data-accent="cyan">
+                        <span class="cert-index">04</span>
+                        <span class="cert-kind">Program</span>
                         <div class="cert-icon">⚡</div>
                         <h3>Peserta Cyber Breaker Development CTF</h3>
                         <div class="issuer">SATRIA SIBER NUSANTARA</div>
                         <div class="date">📅 CBC Program</div>
                         <div class="description">
-                            Program pengembangan kemampuan di bidang cyber security yang fokus pada 
+                            Program pengembangan kemampuan di bidang cyber security yang fokus pada
                             offensive security techniques dan ethical hacking methodologies.
                         </div>
+                        <div class="cert-chips"><span>Offensive</span><span>Development</span><span>CBC</span></div>
                         <a href="assets/Ikhsan Rasyid Rabbani (CBC).pdf" target="_blank" rel="noopener noreferrer" class="cert-btn">
                             📄 Lihat Sertifikat
                         </a>
                     </div>
                 </div>
 
-                <div class="cert-item reveal">
-                    <div class="cert-card">
+                <!-- Sertifikat 5: Bug Bounty -->
+                <div class="cert-item reveal" data-cat="bug-bounty prestasi">
+                    <div class="cert-card" data-accent="rose">
+                        <span class="cert-index">05</span>
+                        <span class="cert-kind">Bug Bounty</span>
                         <div class="cert-icon">🐞</div>
                         <h3>my first Bug Bounty</h3>
                         <div class="issuer">E-Learning Bug Bounty Program</div>
                         <div class="date">📅 Project Manager: Bagus Hasan Ali</div>
                         <div class="description">
-                            Apresiasi atas kontribusi dalam mengidentifikasi dan melaporkan kerentanan 
+                            Apresiasi atas kontribusi dalam mengidentifikasi dan melaporkan kerentanan
                             keamanan siber. Berpengalaman dalam vulnerability disclosure dan responsible disclosure practices.
                         </div>
+                        <div class="cert-chips"><span>Disclosure</span><span>E-Learning</span><span>SMKN 69</span></div>
                         <a href="assets/Sertifikat Ikhsan.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn">
                             📄 Lihat Sertifikat
                         </a>
                     </div>
                 </div>
 
-                <div class="cert-item reveal">
-                    <div class="cert-card">
+                <!-- Sertifikat 6: Konselor Sebaya -->
+                <div class="cert-item reveal" data-cat="soft-skill">
+                    <div class="cert-card" data-accent="emerald">
+                        <span class="cert-index">06</span>
+                        <span class="cert-kind">Soft Skill</span>
                         <div class="cert-icon">🤝</div>
                         <h3>Konselor Sebaya</h3>
                         <div class="issuer">Program Konselor Sebaya</div>
                         <div class="date">📅 Sertifikat Resmi</div>
                         <div class="description">
-                            Sertifikat sebagai Konselor Sebaya, menunjukkan kemampuan interpersonal, 
+                            Sertifikat sebagai Konselor Sebaya, menunjukkan kemampuan interpersonal,
                             empati, dan kepemimpinan dalam membantu teman sebaya.
                         </div>
+                        <div class="cert-chips"><span>Empati</span><span>Interpersonal</span><span>PIK-R</span></div>
                         <a href="assets/IKHSAN Konselor Sebaya.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn">
                             📄 Lihat Sertifikat
                         </a>
                     </div>
                 </div>
 
-                <div class="cert-item reveal">
-                    <div class="cert-card">
+                <!-- Sertifikat 7: UKBI -->
+                <div class="cert-item reveal" data-cat="bahasa">
+                    <div class="cert-card" data-accent="orange">
+                        <span class="cert-index">07</span>
+                        <span class="cert-kind">Bahasa</span>
                         <div class="cert-icon">📖🇮🇩</div>
                         <h3>Uji Kemampuan Berbahasa Indonesia</h3>
                         <div class="issuer">Sertifikat Uji Kemampuan Berbahasa Indonesia</div>
@@ -333,29 +1378,37 @@
                         <div class="description">
                             Predikat ini menunjukkan bahwa peserta uji memiliki kemahiran yang sangat memadai dalam berkomunikasi dengan menggunakan bahasa Indonesia, baik lisan maupun tulis. Dengan kemahiran ini yang bersangkutan tidak memiliki kendala dalam berkomunikasi untuk keperluan sintas dan sosial. Peserta juga tidak terkendala dalam berkomunikasi untuk keperluan keprofesian, baik keprofesian yang sederhana maupun kompleks.
                         </div>
+                        <div class="cert-chips"><span>UKBI</span><span>Lisan &amp; Tulis</span><span>Berlaku s/d 2028</span></div>
                         <a href="assets/SK-SD-BB-1384355-20260908113321-Cs4nA.PDF" target="_blank" rel="noopener noreferrer" class="cert-btn">
-                             Lihat Sertifikat
+                            📄 Lihat Sertifikat
                         </a>
                     </div>
                 </div>
 
-                <div class="cert-item reveal">
-                    <div class="cert-card">
+                <!-- Sertifikat 8: Itechnocup -->
+                <div class="cert-item reveal" data-cat="kompetisi">
+                    <div class="cert-card" data-accent="teal">
+                        <span class="cert-index">08</span>
+                        <span class="cert-kind">Kompetisi</span>
                         <div class="cert-icon">🎯</div>
                         <h3>Peserta CTF Itechnocup</h3>
                         <div class="issuer">Competition Itechnocup PNJ 2026</div>
-                        <div class="date">📅 17 Agustus - 29September 2026</div>
+                        <div class="date">📅 17 Agustus - 29 September 2026</div>
                         <div class="description">
                             Berpartisipasi sebagai peserta dalam kompetisi Capture The Flag (CTF) yang diselenggarakan oleh Universitas PNJ dengan judul acara Itechnocup 2026. Berkompetisi dengan siswa/i SMA/K/Sederajat dan Mahasiswa dalam menemukan celah keamanan, melalui sistem lomba Capture The Flag (CTF).
                         </div>
+                        <div class="cert-chips"><span>PNJ</span><span>SMA/K &amp; Mahasiswa</span><span>2026</span></div>
                         <a href="assets/SERTIFIKAT PESERTA_ITECHNOCUP.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn">
-                             Lihat Sertifikat
+                            📄 Lihat Sertifikat
                         </a>
                     </div>
                 </div>
 
-                <div class="cert-item reveal">
-                    <div class="cert-card">
+                <!-- Sertifikat 9: Meta4Sec x Redlimit -->
+                <div class="cert-item reveal" data-cat="kompetisi">
+                    <div class="cert-card" data-accent="magenta">
+                        <span class="cert-index">09</span>
+                        <span class="cert-kind">Kompetisi</span>
                         <div class="cert-icon">🎯</div>
                         <h3>Peserta Meta4Sec x Redlimit CTF</h3>
                         <div class="issuer">Competition Meta4Sec 3.0 2026</div>
@@ -363,52 +1416,64 @@
                         <div class="description">
                             Berpartisipasi dalam kompetisi Capture The Flag (CTF) yang diselenggarakan oleh Redlimit dan Komunitas Meta4Sec. Mengasah kemampuan dalam keamanan siber dengan menggunakan berbagai teknik dan strategi untuk menyelesaikan tantangan yang diberikan.
                         </div>
+                        <div class="cert-chips"><span>Meta4Sec 3.0</span><span>Redlimit</span><span>Komunitas</span></div>
                         <a href="assets/Ikhsan Rasyid Sertif Redlimit.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn">
-                             Lihat Sertifikat
+                            📄 Lihat Sertifikat
                         </a>
                     </div>
                 </div>
-                
+            </div>
+
+            <div class="cert-cta reveal">
+                <p>Semua berkas sertifikat tersimpan dan dapat dibuka langsung dari tombol di setiap kartu.</p>
+                <a href="assets/CV Ikhsan Rasyid Rabbani 2026.pdf" class="btn btn-primary" download>📑 Unduh CV Lengkap</a>
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- ══════════════════ PROJECTS ══════════════════ -->
     <section id="projects" class="projects">
         <div class="container">
             <div class="section-header reveal">
-                <h2>Project Portfolio</h2>
+                <span class="section-tag" data-accent="amber">Proyek</span>
+                <h2 class="section-title">Portfolio <span class="gradient-text">Proyek Nyata</span></h2>
                 <div class="section-line"></div>
-                <p>Proyek nyata yang telah saya kerjakan dalam bidang Cyber Security</p>
+                <p class="section-desc">Proyek nyata yang telah saya kerjakan dalam bidang Cyber Security</p>
             </div>
 
-            <div class="project-showcase reveal">
+            <div class="project-showcase reveal" data-accent="violet">
                 <div class="project-header">
                     <div class="project-status">Completed</div>
-                    <div class="project-meta">
-                        📁 Cyber Security Project | Telkom DigiUp 2025
-                    </div>
+                    <div class="project-meta">📁 Cyber Security Project | Telkom DigiUp 2025</div>
+                    <span class="project-no">01</span>
                 </div>
 
-                <h3>🔒 Attack & Defense: IDS Implementation dengan Snort</h3>
+                <h3>🔒 Attack &amp; Defense: IDS Implementation dengan Snort</h3>
+
+                <div class="project-metrics">
+                    <span class="pm-chip" data-accent="cyan">Ubuntu 22</span>
+                    <span class="pm-chip" data-accent="rose">Attack &amp; Defense</span>
+                    <span class="pm-chip" data-accent="emerald">IDS Snort</span>
+                    <span class="pm-chip" data-accent="amber">Hardening</span>
+                </div>
 
                 <div class="project-details">
-                    <div class="project-detail-item">
+                    <div class="project-detail-item" data-accent="violet">
                         <strong>📌 Title</strong>
                         <p>Attack dan Defense serta membangun Sistem IDS dengan Snort untuk Mendeteksi Serangan pada Jaringan/Server Ubuntu 22</p>
                     </div>
 
-                    <div class="project-detail-item">
-                        <strong>️ Problem</strong>
+                    <div class="project-detail-item" data-accent="red">
+                        <strong>⚠️ Problem</strong>
                         <p>Terdapat sebuah Website HTTP hasil dari server APACHE2 yang saya hosting lokal di Ubuntu Server, dan masih ada banyak kerentanan, salah satunya adalah mudah di-DDOS dan websitenya down.</p>
                     </div>
 
-                    <div class="project-detail-item">
+                    <div class="project-detail-item" data-accent="emerald">
                         <strong>✅ Solution</strong>
                         <p>Saya melakukan hardening di Ubuntu Server tepatnya di server APACHE2 agar web lokal host yang saya host tidak mudah di-DDOS ataupun ada kerentanan lainnya. Membangun sistem Intrusion Detection System (IDS) menggunakan Snort untuk mendeteksi dan memonitor serangan pada jaringan/server.</p>
                     </div>
 
-                    <div class="project-detail-item">
+                    <div class="project-detail-item" data-accent="cyan">
                         <strong>🛠️ Tools Used</strong>
                         <div class="tools-used">
                             <span class="tool-badge">Nmap</span>
@@ -423,72 +1488,544 @@
                     </div>
                 </div>
             </div>
+
+            <!-- Project 2 -->
+            <div class="project-showcase reveal" data-accent="rose">
+                <div class="project-header">
+                    <div class="project-status">Completed</div>
+                    <div class="project-meta">🐞 Bug Bounty Program | SMKN 69 Jakarta 2026</div>
+                    <span class="project-no">02</span>
+                </div>
+
+                <h3>🐛 E-Learning SMKN 69 Vulnerability Disclosure</h3>
+
+                <div class="project-metrics">
+                    <span class="pm-chip" data-accent="rose">Bug Bounty</span>
+                    <span class="pm-chip" data-accent="violet">Responsible Disclosure</span>
+                    <span class="pm-chip" data-accent="cyan">Web Security</span>
+                    <span class="pm-chip" data-accent="lime">Otodidak</span>
+                </div>
+
+                <div class="project-details">
+                    <div class="project-detail-item" data-accent="rose">
+                        <strong>📌 Title</strong>
+                        <p>Identifikasi dan Pelaporan Kerentanan pada Website E-Learning SMKN 69 Jakarta</p>
+                    </div>
+
+                    <div class="project-detail-item" data-accent="red">
+                        <strong>⚠️ Problem</strong>
+                        <p>Website E-Learning sekolah yang digunakan untuk kegiatan belajar mengajar memiliki beberapa kerentanan keamanan yang berpotensi disalahgunakan oleh pihak yang tidak bertanggung jawab.</p>
+                    </div>
+
+                    <div class="project-detail-item" data-accent="emerald">
+                        <strong>✅ Solution</strong>
+                        <p>Melakukan penetration testing secara etis, mendokumentasikan kerentanan yang ditemukan, dan melaporkannya kepada pihak sekolah melalui responsible disclosure. Kerentanan berhasil diidentifikasi dan dilaporkan sehingga sistem dapat diperbaiki.</p>
+                    </div>
+
+                    <div class="project-detail-item" data-accent="cyan">
+                        <strong>🛠️ Tools Used</strong>
+                        <div class="tools-used">
+                            <span class="tool-badge">Burp Suite</span>
+                            <span class="tool-badge">OWASP ZAP</span>
+                            <span class="tool-badge">Manual Testing</span>
+                            <span class="tool-badge">Documentation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="assets/Sertifikat Ikhsan.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn project-btn">📄 Lihat Sertifikat</a>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-showcase reveal" data-accent="cyan">
+                <div class="project-header">
+                    <div class="project-status">Live</div>
+                    <div class="project-meta">💻 Web Project | Portfolio Pribadi 2026</div>
+                    <span class="project-no">03</span>
+                </div>
+
+                <h3>🎨 Website Portofolio Pribadi</h3>
+
+                <div class="project-metrics">
+                    <span class="pm-chip" data-accent="cyan">HTML</span>
+                    <span class="pm-chip" data-accent="violet">CSS</span>
+                    <span class="pm-chip" data-accent="amber">JavaScript</span>
+                    <span class="pm-chip" data-accent="emerald">Responsive</span>
+                </div>
+
+                <div class="project-details">
+                    <div class="project-detail-item" data-accent="cyan">
+                        <strong>📌 Title</strong>
+                        <p>Membangun website portofolio pribadi untuk menampilkan perjalanan belajar, keahlian, sertifikasi, dan proyek di bidang cyber security.</p>
+                    </div>
+                    <div class="project-detail-item" data-accent="amber">
+                        <strong>🎯 Tujuan</strong>
+                        <p>Menyediakan satu tempat yang rapi untuk memperlihatkan bukti karya dan sertifikat, sehingga mudah dibagikan kepada guru, recruiter, maupun komunitas.</p>
+                    </div>
+                    <div class="project-detail-item" data-accent="emerald">
+                        <strong>✅ Hasil</strong>
+                        <p>Website statis dengan 20 bagian konten, 9 sertifikat yang bisa difilter, 6 pilihan tema warna, animasi saat scroll, dan tampilan yang menyesuaikan layar ponsel.</p>
+                    </div>
+                    <div class="project-detail-item" data-accent="violet">
+                        <strong>🛠️ Tools Used</strong>
+                        <div class="tools-used">
+                            <span class="tool-badge">HTML5</span>
+                            <span class="tool-badge">CSS3</span>
+                            <span class="tool-badge">JavaScript</span>
+                            <span class="tool-badge">Google Fonts</span>
+                            <span class="tool-badge">AI Assisted</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://github.com/Suzumecan" target="_blank" rel="noopener noreferrer" class="cert-btn project-btn">🐙 Lihat GitHub</a>
+            </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- ══════════════════ LAB ══════════════════ -->
+    <section id="lab" class="lab">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-accent="orange">Lab Environment</span>
+                <h2 class="section-title">Lab &amp; <span class="gradient-text">Lingkungan Belajar</span></h2>
+                <div class="section-line"></div>
+                <p class="section-desc">Setup laboratorium yang saya gunakan untuk belajar dan bereksperimen</p>
+            </div>
+
+            <div class="lab-grid">
+                <div class="lab-card reveal" data-accent="violet" data-delay="0">
+                    <div class="lab-icon">🐧</div>
+                    <h3>Primary OS</h3>
+                    <h4>Kali Linux</h4>
+                    <p>Sistem operasi utama untuk penetration testing dan security assessment</p>
+                    <div class="lab-features">
+                        <span>✓ Command Line</span>
+                        <span>✓ Security Tools</span>
+                        <span>✓ Daily Driver</span>
+                    </div>
+                </div>
+
+                <div class="lab-card reveal" data-accent="orange" data-delay="90">
+                    <div class="lab-icon">🖥️</div>
+                    <h3>Server OS</h3>
+                    <h4>Ubuntu &amp; Debian</h4>
+                    <p>Mengoperasikan OS Linux untuk web server, DNS Server, dan SSH</p>
+                    <div class="lab-features">
+                        <span>✓ Web Server</span>
+                        <span>✓ DNS Server</span>
+                        <span>✓ SSH Management</span>
+                    </div>
+                </div>
+
+                <div class="lab-card reveal" data-accent="emerald" data-delay="180">
+                    <div class="lab-icon">🌐</div>
+                    <h3>Network</h3>
+                    <h4>Cisco Packet Tracer</h4>
+                    <p>Simulasi jaringan LAN/WAN untuk pembelajaran topologi jaringan</p>
+                    <div class="lab-features">
+                        <span>✓ LAN Simulation</span>
+                        <span>✓ WAN Config</span>
+                        <span>✓ Topology Design</span>
+                    </div>
+                </div>
+
+                <div class="lab-card reveal" data-accent="cyan" data-delay="270">
+                    <div class="lab-icon">🐳</div>
+                    <h3>Deployment</h3>
+                    <h4>Docker</h4>
+                    <p>Mempelajari deploy web menggunakan Docker untuk containerization</p>
+                    <div class="lab-features">
+                        <span>✓ Containerization</span>
+                        <span>✓ Web Deploy</span>
+                        <span>✓ DevOps Basics</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lab Topology -->
+            <div class="lab-topology reveal">
+                <h3 class="mini-heading center">Gambaran Topologi Lab</h3>
+                <div class="topo-flow">
+                    <div class="topo-node" data-accent="violet"><span>🐧</span><b>Kali Linux</b><small>Penetration Testing</small></div>
+                    <span class="topo-link" data-accent="rose"></span>
+                    <div class="topo-node" data-accent="emerald"><span>🌐</span><b>Router / Switch</b><small>LAN &amp; WAN</small></div>
+                    <span class="topo-link" data-accent="cyan"></span>
+                    <div class="topo-node" data-accent="orange"><span>🖥️</span><b>Ubuntu Server</b><small>Apache2 / Nginx</small></div>
+                    <span class="topo-link" data-accent="amber"></span>
+                    <div class="topo-node" data-accent="rose"><span>🚨</span><b>Snort IDS</b><small>Deteksi Serangan</small></div>
+                    <span class="topo-link" data-accent="lime"></span>
+                    <div class="topo-node" data-accent="cyan"><span>🐳</span><b>Docker Host</b><small>Deploy Web PHP</small></div>
+                </div>
+                <p class="topo-note">Seluruh pengujian dilakukan pada jaringan lab milik sendiri, terisolasi, dan tidak menyentuh sistem pihak lain tanpa izin.</p>
+            </div>
+
+            <!-- Lab Checklist -->
+            <div class="lab-checklist reveal">
+                <div class="lc-col" data-accent="rose">
+                    <h4>🛡️ Yang Saya Uji</h4>
+                    <ul>
+                        <li>Scanning port &amp; service</li>
+                        <li>Kerentanan web (SQLi, XSS)</li>
+                        <li>Brute force pada lab</li>
+                        <li>Analisis trafik jaringan</li>
+                    </ul>
+                </div>
+                <div class="lc-col" data-accent="emerald">
+                    <h4>🔧 Yang Saya Amankan</h4>
+                    <ul>
+                        <li>Konfigurasi UFW Firewall</li>
+                        <li>Hardening Apache2 &amp; Nginx</li>
+                        <li>Pengamanan akses SSH</li>
+                        <li>Monitoring dengan Snort</li>
+                    </ul>
+                </div>
+                <div class="lc-col" data-accent="cyan">
+                    <h4>🚀 Yang Saya Deploy</h4>
+                    <ul>
+                        <li>Website front end sederhana</li>
+                        <li>Backend PHP</li>
+                        <li>Container Docker</li>
+                        <li>DNS Server lokal</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ ROADMAP ══════════════════ -->
+    <section id="roadmap" class="roadmap">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-accent="rose">Roadmap</span>
+                <h2 class="section-title">Sedang <span class="gradient-text">Saya Pelajari</span></h2>
+                <div class="section-line"></div>
+                <p class="section-desc">Arah belajar saya selanjutnya — progres jujur, bukan sekadar rencana</p>
+            </div>
+
+            <div class="roadmap-grid">
+                <div class="rm-card reveal" data-accent="rose">
+                    <div class="rm-head"><span class="rm-icon">🐞</span><h3>Bug Bounty Lanjutan</h3><span class="rm-state">Berjalan</span></div>
+                    <p>Memperdalam metodologi pelaporan dan variasi kerentanan web setelah bug bounty pertama di E-Learning sekolah.</p>
+                    <div class="progress-bar"><div class="progress-fill" data-progress="65"></div></div>
+                    <div class="rm-tags"><span>OWASP</span><span>Report Writing</span></div>
+                </div>
+                <div class="rm-card reveal" data-accent="cyan">
+                    <div class="rm-head"><span class="rm-icon">🐘</span><h3>Backend PHP</h3><span class="rm-state">Berjalan</span></div>
+                    <p>Mempelajari cara kerja sisi server agar bisa memahami sumber kerentanan, bukan hanya gejalanya.</p>
+                    <div class="progress-bar"><div class="progress-fill" data-progress="60"></div></div>
+                    <div class="rm-tags"><span>PHP</span><span>Database</span></div>
+                </div>
+                <div class="rm-card reveal" data-accent="lime">
+                    <div class="rm-head"><span class="rm-icon">🐳</span><h3>Docker &amp; Deployment</h3><span class="rm-state">Berjalan</span></div>
+                    <p>Membiasakan deploy web memakai Docker supaya lingkungan lab konsisten dan mudah diulang.</p>
+                    <div class="progress-bar"><div class="progress-fill" data-progress="55"></div></div>
+                    <div class="rm-tags"><span>Docker</span><span>Container</span></div>
+                </div>
+                <div class="rm-card reveal" data-accent="orange">
+                    <div class="rm-head"><span class="rm-icon">🚨</span><h3>Blue Team &amp; IDS</h3><span class="rm-state">Berjalan</span></div>
+                    <p>Melanjutkan proyek Snort: membaca alert, memahami pola serangan, dan memperkuat sisi pertahanan.</p>
+                    <div class="progress-bar"><div class="progress-fill" data-progress="50"></div></div>
+                    <div class="rm-tags"><span>Snort</span><span>Monitoring</span></div>
+                </div>
+                <div class="rm-card reveal" data-accent="violet">
+                    <div class="rm-head"><span class="rm-icon">🚩</span><h3>CTF Kategori Baru</h3><span class="rm-state">Berjalan</span></div>
+                    <p>Mencoba kategori di luar web: kripto, forensik, dan misc, untuk memperluas cara berpikir saat kompetisi.</p>
+                    <div class="progress-bar"><div class="progress-fill" data-progress="45"></div></div>
+                    <div class="rm-tags"><span>Crypto</span><span>Forensics</span></div>
+                </div>
+                <div class="rm-card reveal" data-accent="blue">
+                    <div class="rm-head"><span class="rm-icon">🇬🇧</span><h3>Bahasa Inggris Aktif</h3><span class="rm-state">Rencana</span></div>
+                    <p>Meningkatkan kemampuan Inggris dari pasif menjadi aktif agar lebih lancar membaca riset dan berdiskusi.</p>
+                    <div class="progress-bar"><div class="progress-fill" data-progress="35"></div></div>
+                    <div class="rm-tags"><span>Reading</span><span>Speaking</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ PRINCIPLES ══════════════════ -->
+    <section class="principles">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-accent="emerald">Prinsip Kerja</span>
+                <h2 class="section-title">Cara Saya <span class="gradient-text">Bekerja &amp; Belajar</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="principle-grid">
+                <div class="principle-card reveal" data-accent="emerald" data-delay="0">
+                    <span class="pc-num">01</span><div class="pc-icon">⚖️</div>
+                    <h3>Izin Dulu, Baru Uji</h3>
+                    <p>Tidak pernah menguji sistem milik orang lain tanpa izin. Semua latihan dilakukan di lab sendiri atau program resmi.</p>
+                </div>
+                <div class="principle-card reveal" data-accent="cyan" data-delay="80">
+                    <span class="pc-num">02</span><div class="pc-icon">📖</div>
+                    <h3>Belajar Mandiri</h3>
+                    <p>Terbiasa mencari materi sendiri, mencoba, gagal, lalu mencoba lagi sampai paham akar masalahnya.</p>
+                </div>
+                <div class="principle-card reveal" data-accent="amber" data-delay="160">
+                    <span class="pc-num">03</span><div class="pc-icon">🤝</div>
+                    <h3>Berbagi Ilmu</h3>
+                    <p>Ilmu yang dibagikan tidak berkurang. Sebagai ketua IT-Club, saya jadi fasilitator untuk teman-teman.</p>
+                </div>
+                <div class="principle-card reveal" data-accent="rose" data-delay="240">
+                    <span class="pc-num">04</span><div class="pc-icon">🎯</div>
+                    <h3>Disiplin &amp; Tanggung Jawab</h3>
+                    <p>Manajemen waktu yang baik, menyelesaikan yang sudah dimulai, dan berani bertanggung jawab atas hasil kerja.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ QUOTE ══════════════════ -->
+    <section class="quote-section">
+        <div class="container">
+            <div class="quote-content reveal">
+                <div class="quote-mark">"</div>
+                <blockquote>
+                    Keamanan siber bukan tentang menjadi yang paling pintar, tapi tentang menjadi yang paling
+                    bertanggung jawab. Setiap celah yang ditemukan adalah kesempatan untuk melindungi,
+                    bukan untuk merusak.
+                </blockquote>
+                <div class="quote-author">
+                    <div class="author-name">— Ikhsan Rasyid Rabbani</div>
+                    <div class="author-role">Ethical Hacker in Training</div>
+                </div>
+                <div class="quote-dots" aria-hidden="true">
+                    <i data-accent="violet"></i><i data-accent="cyan"></i><i data-accent="lime"></i>
+                    <i data-accent="amber"></i><i data-accent="rose"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ FAQ ══════════════════ -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-accent="magenta">FAQ</span>
+                <h2 class="section-title">Pertanyaan yang <span class="gradient-text">Sering Ditanyakan</span></h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item reveal" data-accent="violet">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Apa itu Ethical Hacking?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ethical Hacking atau peretasan etis adalah praktik menguji sistem keamanan dengan izin pemilik sistem untuk menemukan kerentanan sebelum peretas jahat menemukannya. Tujuannya untuk memperkuat keamanan, bukan merusaknya.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-accent="indigo">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Mengapa Anda memilih bidang Cyber Security?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Saya tertarik karena Cyber Security menggabungkan problem-solving, kreativitas, dan tanggung jawab sosial. Dengan perkembangan teknologi yang pesat, kebutuhan akan profesional keamanan siber semakin meningkat.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-accent="cyan">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Apa itu CTF (Capture The Flag)?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>CTF adalah kompetisi keamanan siber di mana peserta memecahkan tantangan keamanan untuk mendapatkan "flag". Ini melatih kemampuan teknis dalam berbagai kategori seperti web security, cryptography, forensik, dan reverse engineering.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-accent="rose">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Apa itu Bug Bounty?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Bug Bounty adalah program di mana perusahaan memberikan penghargaan kepada peneliti keamanan yang menemukan dan melaporkan kerentanan di sistem mereka secara bertanggung jawab (responsible disclosure).</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-accent="emerald">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Apa rencana Anda setelah lulus SMK?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Saya berencana melanjutkan karir sebagai Penetration Testing Professional atau Security Consultant. Saya juga mempertimbangkan untuk melanjutkan pendidikan tinggi di bidang Cyber Security.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-accent="lime">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Bagaimana cara saya memulai belajar Cyber Security?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Mulai dari dasar jaringan komputer dan sistem operasi Linux. Ikuti pelatihan online seperti DigiUp, ikut CTF untuk pemula, dan praktikkan di lab environment sendiri. Yang paling penting: belajar etika dan bertanggung jawab.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-accent="amber">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Apakah Anda menerima ajakan menguji sistem orang lain?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Hanya jika ada izin tertulis dari pemilik sistem atau melalui program bug bounty resmi. Tanpa itu, saya tidak melakukan pengujian — ini batas etika yang saya pegang sejak awal belajar.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-accent="orange">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Bisakah sertifikat di website ini diverifikasi?</span>
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Bisa. Setiap kartu sertifikat pada bagian Sertifikasi memiliki tombol "Lihat Sertifikat" yang membuka berkas aslinya, lengkap dengan penyelenggara dan tanggal pelaksanaan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ CONTACT ══════════════════ -->
     <section id="contact" class="contact">
         <div class="container">
             <div class="section-header reveal">
-                <h2>Hubungi Saya</h2>
+                <span class="section-tag" data-accent="red">Hubungi Saya</span>
+                <h2 class="section-title">Mari <span class="gradient-text">Terhubung</span></h2>
                 <div class="section-line"></div>
-                <p>Tertarik untuk berkolaborasi? Mari terhubung!</p>
+                <p class="section-desc">Tertarik untuk berkolaborasi? Mari terhubung!</p>
+            </div>
+
+            <div class="contact-banner reveal">
+                <span class="cb-dot"><span class="status-dot"></span></span>
+                <div>
+                    <b>Terbuka untuk kolaborasi, tim CTF, dan peluang magang</b>
+                    <small>Cyber Security · Networking · Web Development — Jakarta Timur &amp; remote</small>
+                </div>
+                <a href="mailto:ikhsanrasyidrabbani@gmail.com" class="btn btn-primary">Kirim Email</a>
             </div>
 
             <div class="contact-wrapper">
                 <div class="contact-info reveal">
                     <h3>Mari Berdiskusi</h3>
                     <p>
-                        Saya terbuka untuk diskusi tentang CTF, bug bounty, security research, 
+                        Saya terbuka untuk diskusi tentang CTF, bug bounty, security research,
                         atau peluang magang di bidang cyber security. Jangan ragu untuk menghubungi saya!
                     </p>
 
-                    <!-- GANTI EMAIL DI BAWAH INI DENGAN EMAIL ANDA -->
-                    <a href="mailto:ikhsanrasyidrabbani@gmail.com?subject=Halo%20Ikhsan%20-%20Tentang%20Cyber%20Security&body=Halo%20Ikhsan,%0A%0ASaya%20menghubungi%20Anda%20melalui%20website%20portofolio%20Anda.%0A%0A[Pesan%20Anda%20di%20sini]%0A%0ATerima%20kasih!" class="contact-item">
+                    <a href="mailto:ikhsanrasyidrabbani@gmail.com" class="contact-item" data-accent="red">
                         <div class="contact-item-icon">📧</div>
                         <div class="contact-item-text">
                             <strong>Email</strong>
                             <span>ikhsanrasyidrabbani@gmail.com</span>
                         </div>
+                        <span class="ci-arrow">→</span>
                     </a>
 
-                    <a href="https://www.linkedin.com/in/ikhsan-rasyid-rabbani-627b84371" class="contact-item">
+                    <a href="tel:+6281319762418" class="contact-item" data-accent="emerald">
+                        <div class="contact-item-icon">📱</div>
+                        <div class="contact-item-text">
+                            <strong>Telepon</strong>
+                            <span>0813-1976-2418</span>
+                        </div>
+                        <span class="ci-arrow">→</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/ikhsan-rasyid-rabbani-627b84371" class="contact-item" target="_blank" rel="noopener noreferrer" data-accent="blue">
                         <div class="contact-item-icon">💼</div>
                         <div class="contact-item-text">
                             <strong>LinkedIn</strong>
                             <span>Ikhsan Rasyid Rabbani</span>
                         </div>
+                        <span class="ci-arrow">→</span>
                     </a>
 
-                    <a href="https://github.com/Suzumecan" target="_blank" rel="noopener noreferrer" class="contact-item">
+                    <a href="https://github.com/Suzumecan" target="_blank" rel="noopener noreferrer" class="contact-item" data-accent="violet">
                         <div class="contact-item-icon">🐙</div>
                         <div class="contact-item-text">
                             <strong>GitHub</strong>
                             <span>github.com/Suzumecan</span>
                         </div>
+                        <span class="ci-arrow">→</span>
                     </a>
+
+                    <a href="https://www.instagram.com/ikhsan.rasyid__" target="_blank" rel="noopener noreferrer" class="contact-item" data-accent="rose">
+                        <div class="contact-item-icon">📷</div>
+                        <div class="contact-item-text">
+                            <strong>Instagram</strong>
+                            <span>@ikhsan.rasyid__</span>
+                        </div>
+                        <span class="ci-arrow">→</span>
+                    </a>
+
+                    <div class="contact-item static" data-accent="amber">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-text">
+                            <strong>Lokasi</strong>
+                            <span>Duren Sawit, Jakarta Timur</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item static" data-accent="cyan">
+                        <div class="contact-item-icon">🎓</div>
+                        <div class="contact-item-text">
+                            <strong>Sekolah</strong>
+                            <span>SMKN 69 Jakarta — SIJA (2024–2028)</span>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="contact-form reveal">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Nama Anda</label>
-                            <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda">
+                    <div class="form-head">
+                        <h3>Kirim Pesan</h3>
+                        <p>Form ini akan membuka aplikasi email Anda dengan pesan yang sudah tersusun.</p>
+                    </div>
+                    <form id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group" data-accent="violet">
+                                <label for="name">Nama Anda</label>
+                                <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda">
+                            </div>
+                            <div class="form-group" data-accent="cyan">
+                                <label for="email">Email Anda</label>
+                                <input type="email" id="email" name="email" required placeholder="email@example.com">
+                            </div>
                         </div>
-                        <div class="form-group">
-                            <label for="email">Email Anda</label>
-                            <input type="email" id="email" name="email" required placeholder="email@example.com">
+                        <div class="form-row">
+                            <div class="form-group" data-accent="emerald">
+                                <label for="phone">Nomor Telepon (Opsional)</label>
+                                <input type="tel" id="phone" name="phone" placeholder="08xxxxxxxxxx">
+                            </div>
+                            <div class="form-group" data-accent="amber">
+                                <label for="subject">Subjek</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Pilih Subjek</option>
+                                    <option value="Kolaborasi Proyek">Kolaborasi Proyek</option>
+                                    <option value="Peluang Magang">Peluang Magang</option>
+                                    <option value="Tim CTF">Tim CTF</option>
+                                    <option value="Konsultasi">Konsultasi</option>
+                                    <option value="Undangan Berbagi Ilmu">Undangan Berbagi Ilmu</option>
+                                    <option value="Lainnya">Lainnya</option>
+                                </select>
+                            </div>
                         </div>
-                        <div class="form-group">
-                            <label for="subject">Subjek</label>
-                            <input type="text" id="subject" name="subject" required placeholder="Subjek pesan">
-                        </div>
-                        <div class="form-group">
+                        <div class="form-group" data-accent="rose">
                             <label for="message">Pesan</label>
                             <textarea id="message" name="message" required placeholder="Tulis pesan Anda di sini..."></textarea>
+                            <span class="char-count" id="charCount">0 karakter</span>
                         </div>
+                        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
                         <button type="submit" class="btn btn-primary contact-submit">
-                            📨 Kirim Pesan
+                            <span>Kirim Pesan</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
                         </button>
                     </form>
                 </div>
@@ -496,24 +2033,91 @@
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">IKHSAN Rasyid Rabbani</div>
-            <p class="footer-tagline">Cyber Security Enthusiast | CTF Player | Bug Bounty Hunter</p>
-            
-            <div class="footer-social">
-                <a href="https://github.com/Suzumecan" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">🐙</a>
-                <a href="https://www.linkedin.com/in/ikhsan-rasyid-rabbani-627b84371" class="social-link" title="LinkedIn">💼</a>
-                <a href="mailto:ikhsanrasyidrabbani@gmail.com" class="social-link" title="Email">📧</a>
-                <a href="https://www.instagram.com/ikhsan.rasyid__" class="social-link" title="Instagram">📷</a>
-            </div>
+    <!-- ══════════════════ FOOTER ══════════════════ -->
+    <footer class="footer">
+        <div class="footer-rainbow" aria-hidden="true"></div>
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <span class="logo-icon">IR</span>
+                            <span class="logo-text">IKHSAN</span>
+                            <span class="logo-dot">.</span>
+                        </div>
+                        <p class="footer-desc">
+                            Penetration Testing | Network System Administrator | Programmer.
+                            Berkomitmen pada keamanan siber yang etis dan bertanggung jawab.
+                        </p>
+                        <div class="footer-social">
+                            <a href="https://github.com/Suzumecan" target="_blank" rel="noopener noreferrer" class="social-link" data-accent="violet" aria-label="GitHub">🐙</a>
+                            <a href="https://www.linkedin.com/in/ikhsan-rasyid-rabbani-627b84371" target="_blank" rel="noopener noreferrer" class="social-link" data-accent="blue" aria-label="LinkedIn">💼</a>
+                            <a href="mailto:ikhsanrasyidrabbani@gmail.com" class="social-link" data-accent="red" aria-label="Email">📧</a>
+                            <a href="https://www.instagram.com/ikhsan.rasyid__" target="_blank" rel="noopener noreferrer" class="social-link" data-accent="rose" aria-label="Instagram">📷</a>
+                        </div>
+                        <div class="footer-status"><span class="status-dot"></span> Tersedia untuk kolaborasi</div>
+                    </div>
 
-            <div class="footer-bottom">
-                <p>&copy; 2026 Ikhsan Rasyid Rabbani. All rights reserved.</p>
+                    <div class="footer-col">
+                        <h4>Navigasi</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home" data-accent="violet">Beranda</a></li>
+                            <li><a href="#about" data-accent="indigo">Tentang</a></li>
+                            <li><a href="#services" data-accent="blue">Layanan</a></li>
+                            <li><a href="#journey" data-accent="cyan">Perjalanan</a></li>
+                            <li><a href="#skills" data-accent="teal">Keahlian</a></li>
+                            <li><a href="#certifications" data-accent="lime">Sertifikasi</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Lainnya</h4>
+                        <ul class="footer-links">
+                            <li><a href="#experience" data-accent="emerald">Pengalaman</a></li>
+                            <li><a href="#projects" data-accent="amber">Proyek</a></li>
+                            <li><a href="#lab" data-accent="orange">Lab</a></li>
+                            <li><a href="#roadmap" data-accent="rose">Roadmap</a></li>
+                            <li><a href="#faq" data-accent="magenta">FAQ</a></li>
+                            <li><a href="#contact" data-accent="red">Kontak</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Kontak</h4>
+                        <ul class="footer-links footer-contact">
+                            <li>📧 ikhsanrasyidrabbani@gmail.com</li>
+                            <li>📱 0813-1976-2418</li>
+                            <li>📍 Duren Sawit, Jakarta Timur</li>
+                            <li>🎓 SMKN 69 Jakarta — SIJA</li>
+                        </ul>
+                        <a href="assets/CV Ikhsan Rasyid Rabbani 2026.pdf" class="footer-cv" download>📑 Unduh CV</a>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Fokus Bidang</h4>
+                        <ul class="footer-tags">
+                            <li data-accent="rose">Penetration Testing</li>
+                            <li data-accent="magenta">Bug Bounty</li>
+                            <li data-accent="emerald">Network Security</li>
+                            <li data-accent="amber">CTF Player</li>
+                            <li data-accent="violet">Ethical Hacking</li>
+                            <li data-accent="orange">Linux Administration</li>
+                            <li data-accent="cyan">Web Development</li>
+                            <li data-accent="lime">Docker Deploy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Ikhsan Rasyid Rabbani. All rights reserved. Made with 💙 in Jakarta.</p>
+                <p class="footer-credit">Dirancang &amp; dibangun sendiri · <span class="gradient-text">HTML · CSS · JavaScript</span></p>
             </div>
         </div>
     </footer>
+
     <script src="js/script.js" defer></script>
 </body>
 </html>
